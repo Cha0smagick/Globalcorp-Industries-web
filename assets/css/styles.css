@@ -198,7 +198,7 @@ code {
   gap: 13px;
   flex: 0 0 auto;
 }
-.brand svg { width: 30px; height: 30px; }
+.brand svg { width: 36px; height: 36px; }
 .brand-word {
   display: flex;
   flex-direction: column;
@@ -574,6 +574,18 @@ code {
 .manifesto p + p { margin-top: 16px; }
 .manifesto em { font-style: normal; color: var(--acid); }
 
+.synergy-close {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(28px, 4vw, 64px);
+  align-items: center;
+  margin-top: clamp(36px, 5vw, 64px);
+}
+.synergy-close img {
+  width: 100%;
+  height: auto;
+}
+
 /* --- statement block ------------------------------------------------------ */
 .statement {
   display: grid;
@@ -640,6 +652,7 @@ code {
   .stat:nth-child(-n + 2) { border-bottom: 1px solid var(--line); }
   .grid-2 { grid-template-columns: 1fr; }
   .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .synergy-close { grid-template-columns: 1fr; }
   .index-list { grid-template-columns: 1fr; }
   .book { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
