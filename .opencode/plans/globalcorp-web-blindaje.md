@@ -169,6 +169,47 @@ Cuatro respuestas del cliente invalidan la base del sitio actual:
 
 ---
 
+## 4c. El perímetro gratuito (auditado 2026-11-30)
+
+14 repositorios declarados por el cliente. Verificado contra la API de GitHub y contra la URL en vivo:
+
+| Repo | En vivo | Estado |
+|---|---|---|
+| `sls-sabermetrics-dashboard` | 200 | Publicado |
+| `professor-pig-sabermetrics-website` | 200 | Publicado |
+| `Baloto-oracle` | 200 | Publicado |
+| `adsense-potential-money-web` | 200 | Publicado — **su canónica apunta a `adsense-auditor-3kh.pages.dev`, no a github.io** |
+| `aprende-estadistica-online-gratis-web` | 200 | Publicado |
+| `Chesslord-aprende-a-jugar-ajedrez-web` | 200 | Publicado |
+| `web-matematica-basica-y-pensamiento-matematico` | 200 | Publicado |
+| `Curso-completo-de-matematica-avanzada-web` | 200 | Publicado |
+| `beat-the-dealer-web-learn-poker-for-free` | 200 | Publicado — **`<title>` y publisher dicen `cha0smagicklabs.com`** |
+| `free-image-tools-web` | 200 | Publicado — **schema `publisher: Cha0smagickLabs`** |
+| `free-video-downloader-web` | 200 | Publicado |
+| `union-tecnocratica-colombiana` | 200 | Publicado |
+| `Aprende-a-jugar-poker-web` | **404** | **Pages desactivado** (`/pages` → 404, sin workflows, rama `main`, lenguaje Astro) |
+| `Donkey-punch` | **404** | **Pages desactivado** (`has_pages: false`, sin workflows) |
+
+**Tareas derivadas:**
+
+- [ ] **T55 · Publicar los 2 repositorios apagados**
+  `Aprende-a-jugar-poker-web` necesita build de Astro → workflow de Pages. `Donkey-punch` necesita Pages activado y una salida estática. Hasta entonces no aparecen en el catálogo: un enlace muerto rompe la doctrina "los huecos se publican".
+  *Aceptación:* ambas URLs responden 200 y entran en `tools.html`.
+
+- [ ] **T56 · Unificar la canónica del auditor AdSense**
+  `github.io/adsense-potential-money-web` y `adsense-auditor-3kh.pages.dev` sirven lo mismo con canónicas cruzadas. Elegir una y redirigir la otra.
+  *Aceptación:* una sola URL canónica responde y la otra redirige.
+
+- [ ] **T57 · Quitar la marca ajena de 2 herramientas**
+  `beat-the-dealer` y `free-image-tools` publican `ChaosmagickLabs` / `cha0smagicklabs.com` en `<title>` y en el schema `publisher`. Sustituir por `Globalcorp Industries` para no romper la desambiguación de entidad — el mismo problema que H04 con Hotmart.
+  *Aceptación:* cero ocurrencias de `ChaosmagickLabs` en el `<head>` de las dos páginas.
+
+- [ ] **T58 · Idioma del perímetro**
+  10 de las 12 herramientas están solo en español, con una web en inglés. Se marcan con chip `ES` para que nadie aterrice engañado. Traducir las 3 de mayor tráfico (Jackpot Estadístico, PixelLibre, AdSense Auditor) si el mercado anglófono responde.
+  *Aceptación:* cada herramienta declara su idioma en la tarjeta.
+
+---
+
 ## 5. Fases atómicas
 
 Cada tarea es verificable por sí sola. Ninguna se da por hecha sin su criterio de aceptación ejecutado.
