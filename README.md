@@ -63,6 +63,10 @@ over HTTP.
 
 ## Design rules
 
+- **Mark:** a wireframe globe compressed between two closing jaws. Official since 2026-11-30.
+  `assets/img/mark.svg` for the header, `favicon.svg` for the tab, PNG icons for devices.
+- **Emblem:** two hands cradling the globe (`assets/img/emblem-hands.png`). Large use only —
+  Synergy section and social cards. Never a favicon: below 48 px it turns to mud.
 - **Palette:** `#050605` void, `#0A0C0A` panel, `#1E221E` hairline, `#F4F6F2` white,
   `#8B948B` dim, **`#A8FF00` acid**. One accent, used in three to five places per page.
 - No shadows, no gradients, no rounded corners. Hairlines only.

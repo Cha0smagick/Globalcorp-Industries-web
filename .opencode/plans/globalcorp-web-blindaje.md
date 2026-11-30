@@ -157,7 +157,11 @@ Cuatro respuestas del cliente invalidan la base del sitio actual:
 
 **Paleta**: `#050605` (void), `#0A0C0A` (panel), `#1E221E` (hairline), `#F4F6F2` (white), `#8B948B` (dim), **`#A8FF00` (acid)**. Un solo acento, usado en 3–5 puntos por página. Sin sombras, sin degradados, sin bordes redondeados.
 
-**Marca**: bloque cizallado — cuadrado con la esquina inferior derecha cortada a 45°. `assets/img/mark.svg`. Aguanta a 16 px sin perder silueta. Se descartaron 11 propuestas generadas con Flux (octágono, monograma G, monolito, hexágono) por genéricas o ilegibles en miniatura.
+**Marca**: **oficial desde 2026-11-30** — globo de meridiano y paralelo comprimido entre dos mordazas que se cierran desde izquierda y derecha. `assets/img/mark.svg` (36 px de cabecera), `favicon.svg` (globo sólido sobre negro), iconos 180/192/512 y `og.jpg`.
+
+**Emblema**: globo terráqueo cernido por dos manos, `assets/img/emblem-hands.png`. Solo uso grande — sección Synergy, tarjetas sociales, cubiertas. Nunca como favicon: a menos de 48 px se convierte en mancha.
+
+*Se descartaron 8 variantes geométricas de manos dibujadas a mano y 4 generadas con Flux: las geométricas leen como maquinaria y las generadas tienen ruido de hatching que sobrevive al umbral. La mano funciona como ilustración, el glifo como marca.*
 
 **Tipografía**: Space Grotesk 600 (display, tracking −0,04 em), Instrument Sans 400/500 (cuerpo), JetBrains Mono 400 (etiquetas, cifras, metadatos). Autoalojadas: 3 archivos variables, 58 KB totales, cero peticiones a Google.
 
