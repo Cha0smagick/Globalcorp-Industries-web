@@ -249,9 +249,9 @@ Cada tarea es verificable por sí sola. Ninguna se da por hecha sin su criterio 
   En cada ficha de producto: quién vende (Hotmart B.V. / Google / RapidAPI), derecho de retracto de **5 días hábiles**, devolución en **15 días calendario**, y garantía voluntaria de **7 días** de Hotmart.
   *Aceptación:* ninguna ficha queda sin vendedor, plazo y procedimiento.
 
-- [ ] **T17 · Migrar los libros a una cuenta de productor propia** — **decisión tomada: (a)**
-  Los 2 títulos son de Globalcorp. Crear cuenta de productor Hotmart a nombre de la empresa y migrar POKER 52 y MIND THE GAP. Hasta que existan las URLs nuevas, la sección de libros **no se publica**: enlazar a la cuenta actual expone al visitante Goetia, Chaos Tarot y Codex Chaoticus en la misma página.
-  *Aceptación:* cada enlace de compra abre un checkout cuyo bloque "Other products from the creator" solo muestra productos de Globalcorp.
+- [ ] **T17 · Migrar los libros a una cuenta de productor propia** — **decisión tomada: (a); publicación provisional activa**
+  Los 2 títulos son de Globalcorp (la portada de POKER 52 lleva el sello "GLOBAL-CORP INDUSTRIES"). Se publican ya en `books.html` con enlace al **checkout directo** de Hotmart (`pay.hotmart.com/...`), no a la página de marketplace. Verificado: el checkout no muestra el bloque "Other products from the creator" (0 coincidencias de Goetia, Tarot, Chaoticus, Technomancy). Crear cuenta de productor propia y migrar; después basta cambiar 2 URLs.
+  *Aceptación:* cada enlace de compra abre un checkout cuyo catálogo ajeno es cero — cumplido hoy con el checkout directo; definitivo tras la migración.
 
 - [ ] **T18 · Términos y condiciones**
   Uso del sitio, licencia de las APIs (uso permitido, límites, SLA), licencia de los libros (personal, no reventa), PI, límite de responsabilidad, ley aplicable y jurisdicción colombiana.
