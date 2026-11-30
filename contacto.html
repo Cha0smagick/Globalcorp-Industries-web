@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto — Globalcorp Solutions</title>
+<meta name="description" content="Cuéntanos el problema en dos frases. Globalcorp Solutions responde si puede resolverlo, qué haría falta y en qué plazos.">
+<meta name="theme-color" content="#08090C">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Globalcorp Solutions">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Contacto — Globalcorp Solutions">
+<meta property="og:description" content="Cuéntanos el problema en dos frases. Respondemos con un alcance realista.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Instrument+Sans:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Globalcorp Solutions, inicio">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 12 50 22.5v19L32 52 14 41.5v-19z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="32" cy="32" r="6.5" fill="currentColor"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">GLOBALCORP</span>
+        <span class="brand__sub">SOLUTIONS</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú"><span></span></button>
+    <nav class="nav" id="nav-principal" data-nav aria-label="Principal">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+        <li><a class="nav__link" href="productos.html">Productos</a></li>
+        <li><a class="nav__link" href="index.html#nosotros">Nosotros</a></li>
+        <li><a class="nav__link" href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+      <div class="nav__cta"><a class="btn btn--primary" href="mailto:contacto@globalcorp.solutions">Escribir ahora</a></div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap" style="max-width:var(--max);">
+      <p class="eyebrow">Contacto</p>
+      <h1 class="display" style="max-width:22ch;margin-top:.9rem;">Dos frases sobre el problema y sabemos si podemos.</h1>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="contacto-title">
+    <div class="wrap">
+      <h2 class="visually-hidden" id="contacto-title" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Formulario de contacto</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-info__block">
+            <b>Correo</b>
+            <a href="mailto:contacto@globalcorp.solutions">contacto@globalcorp.solutions</a>
+          </div>
+          <div class="contact-info__block">
+            <b>Modalidad</b>
+            <span>Proyectos en remoto, en cualquier país</span>
+          </div>
+          <div class="contact-info__block">
+            <b>Respuesta</b>
+            <span>Normalmente en un día laborable</span>
+          </div>
+
+          <hr class="rule" style="margin-block:.5rem;">
+
+          <div class="contact-info__block">
+            <b>Ayuda a responderte mejor</b>
+            <span class="muted" style="font-size:.92rem;">
+              Qué pasa hoy, a quién le pasa y qué has intentado. Si hay un plazo o un
+              presupuesto de referencia, dilo: ahorra dos correos.
+            </span>
+          </div>
+        </div>
+
+        <form class="form" data-contact-form data-mailto="contacto@globalcorp.solutions"
+              action="mailto:contacto@globalcorp.solutions" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required autocomplete="name" placeholder="Cómo te llamas">
+          </div>
+          <div class="field">
+            <label for="email">Correo</label>
+            <input id="email" name="email" type="email" required autocomplete="email" placeholder="tu@empresa.com">
+          </div>
+          <div class="field">
+            <label for="tipo">Qué necesitas</label>
+            <select id="tipo" name="tipo">
+              <option>Web o plataforma</option>
+              <option>App Android</option>
+              <option>Sistema a medida</option>
+              <option>Mantenimiento</option>
+              <option>Aún no lo sé</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="mensaje">El problema</label>
+            <textarea id="mensaje" name="mensaje" required placeholder="Qué pasa, a quién le pasa y qué has intentado hasta ahora."></textarea>
+          </div>
+          <div class="form__foot">
+            <small>Se abre tu cliente de correo con el mensaje listo. Tus datos se usan solo para responderte.</small>
+            <button class="btn btn--primary" type="submit">
+              Enviar mensaje
+              <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h12M9.5 3.5 14 8l-4.5 4.5"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__wordmark">GLOBALCORP <span>SOLUTIONS</span></p>
+        <p class="muted" style="max-width:34ch;font-size:.9rem;">Estudio de software. Webs, apps Android y sistemas a medida para problemas concretos.</p>
+      </div>
+      <div class="footer__col">
+        <b>Navegar</b>
+        <a href="servicios.html">Servicios</a>
+        <a href="productos.html">Productos</a>
+        <a href="index.html#nosotros">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer__col">
+        <b>Contacto</b>
+        <a href="mailto:contacto@globalcorp.solutions">contacto@globalcorp.solutions</a>
+        <span>Proyectos en remoto</span>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Globalcorp Solutions</span>
+      <span>Hecho a medida, como todo lo demás.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

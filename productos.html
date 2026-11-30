@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Productos y packs — Globalcorp Solutions</title>
+<meta name="description" content="Packs de trabajo de Globalcorp Solutions: presencia web, app Android, sistema a medida y mantenimiento. Alcance cerrado, precio a cotización según el problema.">
+<meta name="theme-color" content="#08090C">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Globalcorp Solutions">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Productos y packs — Globalcorp Solutions">
+<meta property="og:description" content="Piezas de catálogo con alcance cerrado: web, app Android, sistema a medida y mantenimiento.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Instrument+Sans:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Globalcorp Solutions, inicio">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 12 50 22.5v19L32 52 14 41.5v-19z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="32" cy="32" r="6.5" fill="currentColor"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">GLOBALCORP</span>
+        <span class="brand__sub">SOLUTIONS</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú"><span></span></button>
+    <nav class="nav" id="nav-principal" data-nav aria-label="Principal">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+        <li><a class="nav__link" href="productos.html" aria-current="page">Productos</a></li>
+        <li><a class="nav__link" href="index.html#nosotros">Nosotros</a></li>
+        <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+      </ul>
+      <div class="nav__cta"><a class="btn btn--primary" href="contacto.html">Hablemos</a></div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap page-hero__grid">
+      <div>
+        <p class="eyebrow">Catálogo</p>
+        <h1 class="display">Piezas de trabajo, no promesas.</h1>
+        <p class="lead">
+          Cada pieza tiene alcance cerrado y un resultado concreto. El precio se cotiza sobre
+          tu caso: dos empresas pueden necesitar el mismo pack con la mitad del trabajo.
+        </p>
+      </div>
+      <div class="page-hero__aside">
+        <span><b>Alcance</b> cerrado</span>
+        <span><b>Precio</b> a cotización</span>
+        <span><b>Entrega</b> por fases</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="catalogo" aria-labelledby="catalogo-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Disponibles ahora</p>
+        <h2 class="display" id="catalogo-title" style="font-size:clamp(1.6rem,3vw,2.2rem);">Cuatro formas de empezar.</h2>
+      </div>
+
+      <!-- Para añadir un producto: duplica un <article class="product"> completo y cambia
+           categoría, nombre, descripción, lista y precio. Nada más. -->
+
+      <div class="card-grid product-grid">
+
+        <article class="product" data-reveal>
+          <span class="product__cat">Web</span>
+          <h2>Presencia web</h2>
+          <p>La web que explica lo que haces y convierte visitas en conversaciones. Sin plantilla.</p>
+          <ul class="product__list">
+            <li>Diseño a medida, hasta 6 secciones</li>
+            <li>Versión móvil probada en dispositivo</li>
+            <li>SEO técnico y datos estructurados</li>
+            <li>Formulario, analítica y aviso de cookies</li>
+            <li>Dominio, despliegue y certificado</li>
+          </ul>
+          <div class="product__price">
+            <b>A cotización</b>
+            <span>2–4 semanas</span>
+          </div>
+        </article>
+
+        <article class="product product--featured" data-reveal style="--d:80ms">
+          <span class="product__badge">Más pedido</span>
+          <span class="product__cat">Android</span>
+          <h2>App Android</h2>
+          <p>Una app que se usa a diario, no una demo que se desinstala el primer día.</p>
+          <ul class="product__list">
+            <li>Diseño de flujos e interfaz</li>
+            <li>Kotlin o Flutter, según el caso</li>
+            <li>Notificaciones, cuenta y modo offline</li>
+            <li>Publicación en Play Store</li>
+            <li>30 días de ajustes tras el lanzamiento</li>
+          </ul>
+          <div class="product__price">
+            <b>A cotización</b>
+            <span>6–12 semanas</span>
+          </div>
+        </article>
+
+        <article class="product" data-reveal style="--d:160ms">
+          <span class="product__cat">Sistema</span>
+          <h2>Sistema a medida</h2>
+          <p>El software que tu operación necesita y ningún proveedor vende en catálogo.</p>
+          <ul class="product__list">
+            <li>Mapa del proceso y reglas del negocio</li>
+            <li>Base de datos y migración de datos</li>
+            <li>Integración con lo que ya usas</li>
+            <li>Panel interno, roles y reportes</li>
+            <li>Documentación y traspaso</li>
+          </ul>
+          <div class="product__price">
+            <b>A cotización</b>
+            <span>6–16 semanas</span>
+          </div>
+        </article>
+
+        <article class="product" data-reveal style="--d:240ms">
+          <span class="product__cat">Servicio continuo</span>
+          <h2>Mantenimiento</h2>
+          <p>Para que lo entregado siga funcionando cuando cambie el móvil, el navegador o la ley.</p>
+          <ul class="product__list">
+            <li>Actualizaciones de seguridad</li>
+            <li>Copias y plan de recuperación</li>
+            <li>Corrección de errores priorizada</li>
+            <li>Bolsa mensual de mejoras</li>
+            <li>Tiempo de respuesta por escrito</li>
+          </ul>
+          <div class="product__price">
+            <b>Cuota mensual</b>
+            <span>Sin permanencia</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="note" style="margin-top:1.75rem;" data-reveal>
+        El catálogo sigue creciendo. Las próximas piezas —con precio cerrado— se publican en
+        esta página. Si te interesa una antes de que salga, escríbenos y la preparamos.
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Cómo se pide</p>
+        <h2 class="display" style="font-size:clamp(1.6rem,3vw,2.2rem);">Tres pasos y una conversación.</h2>
+      </div>
+      <div class="process" data-reveal>
+        <div class="process__item">
+          <span class="process__num">01</span>
+          <div class="process__body"><h3>Cuentas el problema</h3><p>Dos frases por correo bastan. Si hay que afinar algo, una llamada de veinte minutos.</p></div>
+        </div>
+        <div class="process__item">
+          <span class="process__num">02</span>
+          <div class="process__body"><h3>Recibes alcance y precio</h3><p>Qué entra, qué no, cuánto cuesta y en qué fechas. Por escrito y sin letra pequeña.</p></div>
+        </div>
+        <div class="process__item">
+          <span class="process__num">03</span>
+          <div class="process__body"><h3>Empezamos por la primera fase</h3><p>No se paga el proyecto entero por adelantado: se cierra cada fase cuando la apruebas.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta" data-reveal>
+        <p class="eyebrow">Siguiente paso</p>
+        <h2 class="display">¿Cuál de estas se parece a tu problema?</h2>
+        <p>Dinos cuál y qué necesitas resolver. Te respondemos con un alcance realista, no con un catálogo de deseos.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="contacto.html">
+            Pedir cotización
+            <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h12M9.5 3.5 14 8l-4.5 4.5"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="servicios.html">Ver servicios</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__wordmark">GLOBALCORP <span>SOLUTIONS</span></p>
+        <p class="muted" style="max-width:34ch;font-size:.9rem;">Estudio de software. Webs, apps Android y sistemas a medida para problemas concretos.</p>
+      </div>
+      <div class="footer__col">
+        <b>Navegar</b>
+        <a href="servicios.html">Servicios</a>
+        <a href="productos.html">Productos</a>
+        <a href="index.html#nosotros">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer__col">
+        <b>Contacto</b>
+        <a href="mailto:contacto@globalcorp.solutions">contacto@globalcorp.solutions</a>
+        <span>Proyectos en remoto</span>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Globalcorp Solutions</span>
+      <span>Hecho a medida, como todo lo demás.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
