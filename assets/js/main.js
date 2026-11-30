@@ -1,10 +1,10 @@
-/* Globalcorp Solutions — interacción mínima */
+/* Globalcorp Industries — minimal interaction. No dependencies, no network. */
 (function () {
   "use strict";
 
   document.documentElement.classList.add("js");
 
-  /* Header: borde al hacer scroll */
+  /* header border on scroll */
   var header = document.querySelector("[data-header]");
   if (header) {
     var onScroll = function () {
@@ -14,20 +14,20 @@
     window.addEventListener("scroll", onScroll, { passive: true });
   }
 
-  /* Navegación móvil */
+  /* mobile navigation */
   var toggle = document.querySelector("[data-nav-toggle]");
   var nav = document.querySelector("[data-nav]");
   if (toggle && nav) {
     var close = function () {
       nav.classList.remove("is-open");
       toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-label", "Abrir menú");
+      toggle.setAttribute("aria-label", "Open menu");
       document.body.classList.remove("nav-open");
     };
     toggle.addEventListener("click", function () {
       var open = nav.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
       document.body.classList.toggle("nav-open", open);
     });
     nav.addEventListener("click", function (e) {
@@ -38,12 +38,12 @@
     });
   }
 
-  /* Año en el pie */
+  /* current year */
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = new Date().getFullYear();
   });
 
-  /* Aparición al entrar en pantalla */
+  /* reveal on enter */
   var items = document.querySelectorAll("[data-reveal]");
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduced || !("IntersectionObserver" in window)) {
@@ -60,18 +60,30 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
-  /* Formulario: sin backend en GitHub Pages, compone un correo */
+  /* reference number: GRC-YYYYMMDD-HHMM, generated locally */
+  var refOut = document.querySelector("#ref");
+  var ref = "";
+  if (refOut) {
+    var d = new Date();
+    var p = function (n) { return String(n).padStart(2, "0"); };
+    ref = "GRC-" + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) + "-" + p(d.getHours()) + p(d.getMinutes());
+    refOut.textContent = ref;
+  }
+
+  /* form: no backend, no storage — compose a mail on the visitor's own client */
   var form = document.querySelector("[data-contact-form]");
   if (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      if (!form.reportValidity()) return;
       var data = new FormData(form);
-      var subject = "Nuevo proyecto — " + (data.get("tipo") || "Globalcorp");
+      var subject = "[" + ref + "] " + (data.get("topic") || "Contact");
       var body =
-        "Nombre: " + (data.get("nombre") || "") + "\n" +
+        "Reference: " + ref + "\n" +
+        "Name: " + (data.get("name") || "") + "\n" +
         "Email: " + (data.get("email") || "") + "\n" +
-        "Tipo de proyecto: " + (data.get("tipo") || "") + "\n\n" +
-        (data.get("mensaje") || "");
+        "Topic: " + (data.get("topic") || "") + "\n\n" +
+        (data.get("message") || "");
       window.location.href =
         "mailto:" + form.dataset.mailto +
         "?subject=" + encodeURIComponent(subject) +
