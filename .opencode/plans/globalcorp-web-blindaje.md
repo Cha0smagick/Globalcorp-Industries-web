@@ -20,7 +20,7 @@ Jurisdicción: **Colombia** (confirmada por los precios en COP de Hotmart)
 | API 1 `sls-sabermetrics` | ficha RapidAPI | Popularity 8.6 · 272 ms · **Test N/A** · **Documentation: not set** · **1 suscriptor** |
 | API 2 `all-football-soccer-info-api` | ficha RapidAPI | Popularity 9.1 · **1591 ms** · **Test 29%** · **1 suscriptor** |
 | Libro 1 | `pay.hotmart.com/N108724985G` | **POKER 52 — The Statistical Method** · $ 92.169 COP |
-| Libro 2 | `hotmart.com/.../V106730857R` | **MIND THE GAP — The 0.3 Seconds That Control Your Life** · $ 36.847 COP · garantía 7 días |
+| Libro 2 | `hotmart.com/.../V106730857R` | **THE RESPONSE GAP — The 0.3 Seconds That Control Your Life** · $ 36.847 COP · garantía 7 días |
 | Productor en Hotmart | checkout de POKER 52 | **"Magia Caotica: Magia del Caos Práctica"** — no Globalcorp |
 | Otros productos del mismo productor | bloque "Other products" | Goetia · The Chaos Tarot · Codex Chaoticus · TECHNOMANCY · Manual de servidores mágicos |
 | Terceros en el sitio | grep de `<link>`/`<script>` | Google Fonts (2 hosts) |
@@ -76,7 +76,7 @@ Cuatro respuestas del cliente invalidan la base del sitio actual:
 - **H10** No hay **Registro Nacional de Bases de Datos (RNBD)** ante la SIC. Si se recolecta cualquier dato personal, es obligatorio inscribir la base.
 - **H11** No existe aviso de identificación del proveedor (nombre o razón social, NIT, domicilio, correo, teléfono).
 - **H12** No se informa el **derecho de retracto**: 5 días hábiles (art. 47 Ley 1480), con devolución del dinero en máximo **15 días calendario** para comercio electrónico (Ley 2439/2024, confirmado por Corte Constitucional C-192 de 2026). El art. 46.4 obliga a informarlo **antes** de la compra.
-- **H13** No se declara la garantía de 7 días que Hotmart ya ofrece en MIND THE GAP.
+- **H13** No se declara la garantía de 7 días que Hotmart ya ofrece en THE RESPONSE GAP.
 - **H14** No hay términos y condiciones de uso del sitio ni de los productos digitales.
 - **H15** No hay declaración de cookies, y el widget de traducción de Google introduce cookies de terceros.
 - **H16** No hay declaración de accesibilidad.

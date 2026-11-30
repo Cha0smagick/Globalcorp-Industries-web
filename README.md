@@ -98,7 +98,7 @@ There is no CMS and no generator. A product is a card; a product page is a file.
 | SLS Sabermetrics | `rapidapi.com/Cha0smagick/api/sls-sabermetrics/pricing` |
 | All Football Soccer Info API | `rapidapi.com/Cha0smagick/api/all-football-soccer-info-api/pricing` |
 | Poker 52 | `pay.hotmart.com/N108724985G` |
-| Mind the Gap | `pay.hotmart.com/V106730857R` |
+| The Response Gap | `pay.hotmart.com/V106730857R` |
 
 RapidAPI has no public per-plan checkout URL (`/checkout` returns 404); `/pricing` is the
 deepest public purchase link. Hotmart links go straight to the checkout, never to the
