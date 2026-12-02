@@ -17,7 +17,7 @@ relative, so a domain switch only touches `canonical`, `og:url`, `og:image` and 
 |---|---|
 | `index.html` | Home: positioning, paid instruments, publications, free perimeter, doctrine, synergy, position |
 | `productos.html` | Paid instruments: SLS Sabermetrics and All Football Soccer Info API — coverage, endpoints, limits, price tiers |
-| `books.html` | The two books, with author, imprint, price and Hotmart checkout links |
+| `books.html` | The four books, with author, imprint, price and Hotmart checkout links |
 | `tools.html` | The free perimeter: 12 live tools, no account, no paywall |
 | `contacto.html` | Contact form. Generates a reference (`GRC-YYYYMMDD-HHMM`) and opens the visitor's own mail client. Nothing is stored server-side |
 | `servicios.html` | Retired page. Meta-refresh stub to `productos.html`, `noindex` |
