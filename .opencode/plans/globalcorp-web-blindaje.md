@@ -1,4 +1,4 @@
-# Plan atómico — Globalcorp Industries: publicar, blindar y posicionar
+# Plan atómico — Globalcorp Company: publicar, blindar y posicionar
 
 Slug: `globalcorp-web-blindaje`
 Repo: `Cha0smagick/Globalcorp-Industries-web` (público, rama `main`, HTML estático sin build)
@@ -11,7 +11,7 @@ Jurisdicción: **Colombia** (confirmada por los precios en COP de Hotmart)
 
 | Comprobación | Fuente | Resultado real |
 |---|---|---|
-| Sitio en vivo | `GET cha0smagick.github.io/Globalcorp-Industries-web/` | **200** (desde 2026-11-30 16:06 UTC) |
+| Sitio en vivo | `GET cha0smagick.github.io/` | **200** (desde 2026-11-30 16:06 UTC) |
 | Workflow de despliegue | `api.github.com/.../actions/runs` | **`Deploy to GitHub Pages` → success** |
 | Rutas | `GET` de 5 rutas | 4×200 + 1×404 propio |
 | `globalcorp.solutions` | `Resolve-DnsName` | **NXDOMAIN** |
@@ -205,7 +205,7 @@ Cuatro respuestas del cliente invalidan la base del sitio actual:
   *Aceptación:* una sola URL canónica responde y la otra redirige.
 
 - [ ] **T57 · Quitar la marca ajena de 2 herramientas**
-  `beat-the-dealer` y `free-image-tools` publican `ChaosmagickLabs` / `cha0smagicklabs.com` en `<title>` y en el schema `publisher`. Sustituir por `Globalcorp Industries` para no romper la desambiguación de entidad — el mismo problema que H04 con Hotmart.
+  `beat-the-dealer` y `free-image-tools` publican `ChaosmagickLabs` / `cha0smagicklabs.com` en `<title>` y en el schema `publisher`. Sustituir por `Globalcorp Company` para no romper la desambiguación de entidad — el mismo problema que H04 con Hotmart.
   *Aceptación:* cero ocurrencias de `ChaosmagickLabs` en el `<head>` de las dos páginas.
 
 - [ ] **T58 · Idioma del perímetro**
@@ -232,7 +232,7 @@ Cada tarea es verificable por sí sola. Ninguna se da por hecha sin su criterio 
 ### FASE B — Idioma e identidad
 
 - [ ] **T03 · Base de URLs única**
-  Destino: `https://globalcorp.com/`. Mientras no exista, `https://cha0smagick.github.io/Globalcorp-Industries-web/`. Todos los enlaces internos **relativos**. Absolutas solo en `canonical`, `og:url`, `og:image` y `sitemap.xml`.
+  Destino: `https://globalcorp.com/`. Mientras no exista, `https://globalcorpcompany.com/`. Todos los enlaces internos **relativos**. Absolutas solo en `canonical`, `og:url`, `og:image` y `sitemap.xml`.
   *Aceptación:* al cambiar de dominio solo hay que tocar esos cuatro tipos de etiqueta, no los enlaces del cuerpo.
 
 - [ ] **T04 · Idioma base: inglés**

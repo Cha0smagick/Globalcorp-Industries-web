@@ -1,4 +1,4 @@
-/* Globalcorp Industries — minimal interaction. No dependencies, no network. */
+/* Globalcorp Company — minimal interaction. No dependencies, no network. */
 (function () {
   "use strict";
 

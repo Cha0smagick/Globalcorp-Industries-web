@@ -1,11 +1,11 @@
-# Globalcorp Industries — public site
+# Globalcorp Company — public site
 
-Static site (HTML + CSS + vanilla JS, no build step) for **Globalcorp Industries**, a private
+Static site (HTML + CSS + vanilla JS, no build step) for **Globalcorp Company**, a private
 software company in Bogotá, Colombia that builds and sells its own data products.
 
 ## Live
 
-**https://cha0smagick.github.io/Globalcorp-Industries-web/**
+**https://globalcorpcompany.com/**
 
 Planned canonical domain: `globalcorp.com` (not registered yet). All internal links are
 relative, so a domain switch only touches `canonical`, `og:url`, `og:image` and the future
