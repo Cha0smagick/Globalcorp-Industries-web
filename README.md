@@ -112,9 +112,8 @@ marketplace page — the producer account also sells unrelated titles that must 
 
 - Legal pages (privacy policy, terms, cookies, accessibility) — required before the site can
   be considered compliant.
-- `contacto@globalcorpcompany.com` has no mailbox yet: the domain is live but no email
-  service is attached. Until one exists the contact form opens a mail client with a
-  non-delivering recipient.
+- Contact address is `globalcorpindustrieslimited@gmail.com`. It is a Gmail mailbox, not a
+  domain mailbox: no email service is attached to `globalcorpcompany.com` yet.
 - `sitemap.xml`, `robots.txt` `Sitemap:` line, per-page canonical audit.
 - Two repositories are not deployed and therefore absent from `/tools.html`:
   `Aprende-a-jugar-poker-web` (Pages disabled, needs an Astro build) and `Donkey-punch`
