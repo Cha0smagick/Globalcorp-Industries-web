@@ -7,7 +7,7 @@ software company in Bogotá, Colombia that builds and sells its own data product
 
 **https://globalcorpcompany.com/**
 
-Planned canonical domain: `globalcorp.com` (not registered yet). All internal links are
+Canonical domain: `globalcorpcompany.com` (live, HTTPS enforced). All internal links are
 relative, so a domain switch only touches `canonical`, `og:url`, `og:image` and the future
 `sitemap.xml`.
 
@@ -112,8 +112,9 @@ marketplace page — the producer account also sells unrelated titles that must 
 
 - Legal pages (privacy policy, terms, cookies, accessibility) — required before the site can
   be considered compliant.
-- `contacto@globalcorp.com` does not exist until the domain is registered. Until then the
-  contact form opens a mail client with a non-resolving recipient.
+- `contacto@globalcorpcompany.com` has no mailbox yet: the domain is live but no email
+  service is attached. Until one exists the contact form opens a mail client with a
+  non-delivering recipient.
 - `sitemap.xml`, `robots.txt` `Sitemap:` line, per-page canonical audit.
 - Two repositories are not deployed and therefore absent from `/tools.html`:
   `Aprende-a-jugar-poker-web` (Pages disabled, needs an Astro build) and `Donkey-punch`
