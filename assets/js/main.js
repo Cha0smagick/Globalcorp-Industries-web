@@ -105,7 +105,7 @@
 
   /* Analytics: GA4, loaded only after the visitor accepts. An empty ID disables
      the tag and the banner alike — paste the real G-XXXXXXXXXX to switch it on. */
-  var GA_ID = "";
+  var GA_ID = "G-N83XVXKK7G";
   var CONSENT_KEY = "gc-consent";
   var consent;
   try { consent = localStorage.getItem(CONSENT_KEY); } catch (e) { consent = null; }
