@@ -103,6 +103,51 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
+  /* Analytics: GA4, loaded only after the visitor accepts. An empty ID disables
+     the tag and the banner alike — paste the real G-XXXXXXXXXX to switch it on. */
+  var GA_ID = "";
+  var CONSENT_KEY = "gc-consent";
+  var consent;
+  try { consent = localStorage.getItem(CONSENT_KEY); } catch (e) { consent = null; }
+
+  var startAnalytics = function () {
+    if (document.getElementById("ga4")) return;
+    var tag = document.createElement("script");
+    tag.id = "ga4";
+    tag.async = true;
+    tag.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(tag);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_ID);
+  };
+
+  if (GA_ID && consent === "yes") {
+    startAnalytics();
+  } else if (GA_ID && !consent) {
+    var bar = document.createElement("div");
+    bar.className = "consent";
+    bar.setAttribute("role", "dialog");
+    bar.setAttribute("aria-label", "Cookie consent");
+    bar.innerHTML =
+      '<div class="wrap"><p>Google Analytics counts visits: pages read, country, device. ' +
+      'Nothing is sold and no advertising profile is built. ' +
+      '<a href="https://policies.google.com/privacy" rel="noopener">What Google stores</a>.</p>' +
+      '<div class="consent-actions">' +
+      '<button type="button" class="btn" data-consent="no">Decline</button>' +
+      '<button type="button" class="btn btn--acid" data-consent="yes">Accept</button>' +
+      "</div></div>";
+    document.body.appendChild(bar);
+    bar.addEventListener("click", function (e) {
+      var choice = e.target.closest("[data-consent]");
+      if (!choice) return;
+      try { localStorage.setItem(CONSENT_KEY, choice.dataset.consent); } catch (err) {}
+      bar.remove();
+      if (choice.dataset.consent === "yes") startAnalytics();
+    });
+  }
+
   /* reference number: GRC-YYYYMMDD-HHMM, generated locally */
   var refOut = document.querySelector("#ref");
   var ref = "";
