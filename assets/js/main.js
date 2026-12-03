@@ -4,6 +4,49 @@
 
   document.documentElement.classList.add("js");
 
+  /* Catalogue: the single place counts and prices live. Add a title or an
+     instrument here and every figure on the site follows — headline words,
+     chips, and the bundle arithmetic. Never re-type a count into a page.
+     The markup keeps its last good value as a static fallback for no-JS. */
+  var CATALOG = {
+    instruments: 2,
+    freeTools: 12,
+    bundle: 59,
+    books: [
+      { id: "poker52", price: 24.99 },
+      { id: "the-response-gap", price: 9.99 },
+      { id: "the-tribe", price: 19 },
+      { id: "hundred-a-month", price: 9.99 },
+      { id: "dark-anthropology", price: 19.9 }
+    ]
+  };
+
+  var WORDS = "zero one two three four five six seven eight nine ten eleven twelve".split(" ");
+  var word = function (n) { return WORDS[n] || String(n); };
+  var cap = function (s) { return s.charAt(0).toUpperCase() + s.slice(1); };
+  var money = function (n) { return "$" + (n % 1 ? n.toFixed(2) : String(n)); };
+  var usd = function (n) { return "$" + n.toFixed(2) + " USD"; };
+
+  var total = Math.round(CATALOG.books.reduce(function (sum, b) { return sum + b.price; }, 0) * 100) / 100;
+  var figures = {
+    instruments: cap(word(CATALOG.instruments)),
+    instrumentsLower: word(CATALOG.instruments),
+    books: word(CATALOG.books.length),
+    booksCap: cap(word(CATALOG.books.length)),
+    titles: String(CATALOG.books.length),
+    freeTools: cap(word(CATALOG.freeTools)),
+    listTotal: money(total),
+    bundle: money(CATALOG.bundle),
+    bundleUsd: usd(CATALOG.bundle),
+    saving: money(total - CATALOG.bundle)
+  };
+  CATALOG.books.forEach(function (b) { figures["price:" + b.id] = usd(b.price); });
+
+  document.querySelectorAll("[data-figure]").forEach(function (el) {
+    var value = figures[el.dataset.figure];
+    if (value) el.textContent = value;
+  });
+
   /* header border on scroll */
   var header = document.querySelector("[data-header]");
   if (header) {
