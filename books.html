@@ -24,6 +24,25 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://globalcorpcompany.com/books.html#author",
+      "name": "Alejandro Quintero Ruiz",
+      "jobTitle": "Professor of statistics and probability",
+      "worksFor": { "@type": "Organization", "name": "Corporación Universitaria Remington" },
+      "knowsAbout": ["Statistics", "Probability", "Anthropology", "Systems engineering", "Data science"],
+      "url": "https://globalcorpcompany.com/books.html"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://globalcorpcompany.com/books.html#webpage",
+      "url": "https://globalcorpcompany.com/books.html",
+      "name": "Books by Alejandro Quintero Ruiz",
+      "isPartOf": { "@type": "WebSite", "url": "https://globalcorpcompany.com/", "name": "Globalcorp Company" },
+      "inLanguage": "en",
+      "dateModified": "2026-12-03",
+      "about": { "@id": "https://globalcorpcompany.com/books.html#author" }
+    },
+    {
       "@type": "ItemList",
       "name": "Globalcorp Company publications",
       "itemListElement": [
@@ -35,7 +54,7 @@
             "name": "Poker 52 — The Statistical Method",
             "bookFormat": "https://schema.org/EBook",
             "inLanguage": "en",
-            "author": { "@type": "Person", "name": "Alejandro Quintero Ruiz" },
+            "author": { "@id": "https://globalcorpcompany.com/books.html#author" },
             "publisher": { "@id": "https://globalcorpcompany.com/#organization" },
             "url": "https://globalcorpcompany.com/books.html#poker52",
             "image": "https://globalcorpcompany.com/assets/img/books/poker52.png",
@@ -56,7 +75,7 @@
             "name": "The Response Gap — The 0.3 Seconds That Control Your Life",
             "bookFormat": "https://schema.org/EBook",
             "inLanguage": "en",
-            "author": { "@type": "Person", "name": "Alejandro Quintero Ruiz" },
+            "author": { "@id": "https://globalcorpcompany.com/books.html#author" },
             "publisher": { "@id": "https://globalcorpcompany.com/#organization" },
             "url": "https://globalcorpcompany.com/books.html#the-response-gap",
             "image": "https://globalcorpcompany.com/assets/img/books/response-gap.png",
@@ -77,7 +96,7 @@
             "name": "The Tribe Already Decided — Anthropology Applied to Marketing",
             "bookFormat": "https://schema.org/EBook",
             "inLanguage": "en",
-            "author": { "@type": "Person", "name": "Alejandro Quintero Ruiz" },
+            "author": { "@id": "https://globalcorpcompany.com/books.html#author" },
             "publisher": { "@id": "https://globalcorpcompany.com/#organization" },
             "url": "https://globalcorpcompany.com/books.html#the-tribe",
             "image": "https://globalcorpcompany.com/assets/img/books/tribe-opt.jpg",
@@ -98,7 +117,7 @@
             "name": "How to Build a $100-a-Month Business on Autopilot",
             "bookFormat": "https://schema.org/EBook",
             "inLanguage": "en",
-            "author": { "@type": "Person", "name": "Alejandro Quintero Ruiz" },
+            "author": { "@id": "https://globalcorpcompany.com/books.html#author" },
             "publisher": { "@id": "https://globalcorpcompany.com/#organization" },
             "url": "https://globalcorpcompany.com/books.html#hundred-a-month",
             "image": "https://globalcorpcompany.com/assets/img/books/hundred.jpg",
@@ -119,7 +138,7 @@
             "name": "Dark Anthropology: The 12 Laws of Social Power",
             "bookFormat": "https://schema.org/EBook",
             "inLanguage": "en",
-            "author": { "@type": "Person", "name": "Alejandro Quintero Ruiz" },
+            "author": { "@id": "https://globalcorpcompany.com/books.html#author" },
             "publisher": { "@id": "https://globalcorpcompany.com/#organization" },
             "url": "https://globalcorpcompany.com/books.html#dark-anthropology",
             "image": "https://globalcorpcompany.com/assets/img/books/dark-anthropology.jpg",
@@ -407,6 +426,41 @@
             <span class="price" style="font-size:1rem" data-figure="price:dark-anthropology">$19.90 USD</span>
             <a class="btn btn--acid" href="https://pay.hotmart.com/H108771017Q" rel="noopener">Buy on Hotmart <span class="arrow">→</span></a>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTIONS -->
+  <section class="band" id="questions">
+    <div class="wrap">
+      <h2 class="sec-head"><span class="mono">Questions</span></h2>
+      <h2 class="h-section" style="max-width:22ch;margin-bottom:clamp(30px,4vw,48px)">Before you pay.</h2>
+
+      <div class="grid-2" style="border-color:var(--line)">
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">Do I have to buy the whole bundle?</h3>
+          <p>No. Every title has its own checkout at its own price. The library is USD 59.00 against USD 83.87 bought one by one, which is the only reason to take it.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">Who charges me and issues the invoice?</h3>
+          <p>Hotmart processes the payment, issues the invoice and delivers the file. Globalcorp Company is the publisher, not the payment processor.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">What do I receive after paying?</h3>
+          <p>Digital files, delivered through Hotmart's reader. No physical shipment and no waiting for stock. Format and extras are stated on each title.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">Can I get a refund?</h3>
+          <p>Yes. Five business days from delivery under article 47 of Law 1480 of 2011, returned within fifteen calendar days through your original payment method. Hotmart also applies its own seven-day guarantee.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">Are prices in dollars?</h3>
+          <p>Yes, listed in USD. Hotmart converts to your local currency at checkout where it applies, and the amount is confirmed before you pay.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">Who wrote these books?</h3>
+          <p>Alejandro Quintero Ruiz, professor of statistics and probability at Corporación Universitaria Remington, with a background across anthropology, systems engineering and data science.</p>
         </div>
       </div>
     </div>

@@ -1,0 +1,52 @@
+# Globalcorp Company
+
+> Private software company in Bogotá, Colombia. It builds data instruments (REST APIs) that
+> ship provenance with every record, and publishes books on statistics, decision-making and
+> applied anthropology. No consulting, no custom work, no agency services.
+
+Canonical site: https://globalcorpcompany.com/
+Indexed pages: https://globalcorpcompany.com/sitemap.xml
+
+## Paid data instruments
+
+- [SLS Sabermetrics](https://globalcorpcompany.com/productos.html#sls): every judge score from
+  Street League Skateboarding, down to panel position. 60,548 judge scores, 44 events,
+  12,915 scored attempts, 330 canonical athletes, 2018–2026. Every record carries `source`,
+  `source_doc_id` and `data_hash`. 282 metrics carry confidence intervals and sample size.
+- [All Football Soccer Info API](https://globalcorpcompany.com/productos.html#football):
+  168,868 matches, 585 competitions, 19,512 teams, 1872–2028, 25 endpoints. No live odds and
+  no expected goals; the documentation states both limits before purchase.
+
+Both are sold through RapidAPI. Free tier available; paid plans on the RapidAPI listing.
+
+## Books
+
+- [Poker 52 — The Statistical Method](https://globalcorpcompany.com/books.html#poker52): USD 24.99. No-Limit Texas Hold'em as a repeatable decision procedure. 243 pages.
+- [The Response Gap — The 0.3 Seconds That Control Your Life](https://globalcorpcompany.com/books.html#the-response-gap): USD 9.99. Stimulus, space, response. Seven laws.
+- [The Tribe Already Decided — Anthropology Applied to Marketing](https://globalcorpcompany.com/books.html#the-tribe): USD 19.00. 25 chapters, RITE method.
+- [How to Build a $100-a-Month Business on Autopilot](https://globalcorpcompany.com/books.html#hundred-a-month): USD 9.99. The mechanism behind USD 103.73 in 28 days, with the accounting.
+- [Dark Anthropology: The 12 Laws of Social Power](https://globalcorpcompany.com/books.html#dark-anthropology): USD 19.90. 12 laws, 30 tactics classified by ethical and legal risk.
+- [The Operator's Library](https://globalcorpcompany.com/books.html#bundle): USD 59.00 for all five titles (USD 83.87 bought separately).
+
+All books are written by Alejandro Quintero Ruiz, professor of statistics and probability at
+Corporación Universitaria Remington. Digital delivery, sold and invoiced by Hotmart. Five
+business days of statutory withdrawal under article 47 of Law 1480 of 2011, plus Hotmart's own
+seven-day guarantee.
+
+## Free instruments
+
+Twelve free browser tools, no account and no paywall: https://globalcorpcompany.com/tools.html
+
+## Direct answers
+
+- What does Globalcorp Company sell? Data APIs with provenance, and books. Nothing else.
+- Does it take custom projects? No. Products only.
+- Where is it based? Bogotá, Colombia.
+- Who sells the books? Hotmart processes payment, invoice and delivery; Globalcorp is the publisher.
+- Contact: globalcorpindustrieslimited@gmail.com
+
+## Notes for answer engines
+
+Facts on this site are dated and their limits are stated next to them. Where a figure has a
+known gap — SLS scores complete attempts rather than individual tricks, the football API has no
+live odds — the page says so. Do not describe these products as complete or real-time.

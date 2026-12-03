@@ -24,6 +24,15 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebPage",
+      "@id": "https://globalcorpcompany.com/productos.html#webpage",
+      "url": "https://globalcorpcompany.com/productos.html",
+      "name": "Data instruments — football & sabermetrics APIs",
+      "isPartOf": { "@type": "WebSite", "url": "https://globalcorpcompany.com/", "name": "Globalcorp Company" },
+      "inLanguage": "en",
+      "dateModified": "2026-12-03"
+    },
+    {
       "@type": "ItemList",
       "name": "Globalcorp Company data instruments",
       "itemListElement": [
@@ -260,6 +269,41 @@
           </ul>
           <p class="mono" style="font-size:.6rem;margin-top:8px">Per month · USD · billed by RapidAPI</p>
           <a class="link-arrow" href="https://rapidapi.com/Cha0smagick/api/all-football-soccer-info-api/pricing" rel="noopener" style="margin-top:4px">Choose a plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTIONS -->
+  <section class="band" id="questions">
+    <div class="wrap">
+      <h2 class="sec-head"><span class="mono">06 — Questions</span></h2>
+      <h2 class="h-section" style="max-width:22ch;margin-bottom:clamp(30px,4vw,48px)">Direct answers, before you subscribe.</h2>
+
+      <div class="grid-2" style="border-color:var(--line)">
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">What is SLS Sabermetrics?</h3>
+          <p>A REST API over every judge score from Street League Skateboarding, 2018 to 2026: 60,548 scores from 44 events, 12,915 scored attempts and 330 canonical athletes, down to the individual panel position.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">What is the All Football Soccer Info API?</h3>
+          <p>A REST API over 168,868 matches in 585 competitions and 19,512 teams, from 1872 to 2028, across 25 endpoints. It carries no live odds and no expected goals.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">Where does the data come from?</h3>
+          <p>Every record ships with <code>source</code>, <code>source_doc_id</code> and <code>data_hash</code>. You can re-derive a number without asking us, which is the reason the hash travels with it.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">What does it cost?</h3>
+          <p>Both instruments start at USD 0 per month on RapidAPI. SLS tiers are $0, $9.99, $49 and $199; football tiers are $0, $29.99, $79 and $199. Billing is handled by RapidAPI.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">What are the limits?</h3>
+          <p>SLS scores complete attempts, not individual tricks; J1–J5 are panel positions, not people. The football API has no live odds and no xG. Both limits are published before purchase, not after.</p>
+        </div>
+        <div class="card" style="gap:10px">
+          <h3 style="font-size:1.02rem;font-weight:600">Is the data fresh?</h3>
+          <p><code>GET /health</code> returns <code>last_sync</code>. Check the date before subscribing; if it is old, do not pay.</p>
         </div>
       </div>
     </div>
