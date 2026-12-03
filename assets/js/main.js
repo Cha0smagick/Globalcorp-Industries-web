@@ -22,7 +22,43 @@
   };
 
   var WORDS = "zero one two three four five six seven eight nine ten eleven twelve".split(" ");
-  var word = function (n) { return WORDS[n] || String(n); };
+  var NUMBERS = {
+    en: WORDS,
+    es: "cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce".split(" "),
+    pt: "zero um dois três quatro cinco seis sete oito nove dez onze doze".split(" ")
+  };
+  var LANG = (document.documentElement.lang || "en").slice(0, 2);
+  var word = function (n) { return (NUMBERS[LANG] || NUMBERS.en)[n] || String(n); };
+
+  /* Interface strings the script writes itself. Pages at /es/ and /pt/ carry
+     lang="es" and "pt", so the counter words and the consent banner follow. */
+  var STRINGS = {
+    en: {
+      menuOpen: "Open menu",
+      menuClose: "Close menu",
+      consentNote: "Google Analytics counts visits: pages read, country, device. Nothing is sold and no advertising profile is built.",
+      consentLink: "What Google stores",
+      decline: "Decline",
+      accept: "Accept"
+    },
+    es: {
+      menuOpen: "Abrir menú",
+      menuClose: "Cerrar menú",
+      consentNote: "Google Analytics cuenta las visitas: páginas leídas, país, dispositivo. No se vende nada y no se construye un perfil publicitario.",
+      consentLink: "Qué guarda Google",
+      decline: "Rechazar",
+      accept: "Aceptar"
+    },
+    pt: {
+      menuOpen: "Abrir menu",
+      menuClose: "Fechar menu",
+      consentNote: "O Google Analytics conta as visitas: páginas lidas, país, dispositivo. Nada é vendido e nenhum perfil publicitário é criado.",
+      consentLink: "O que o Google guarda",
+      decline: "Recusar",
+      accept: "Aceitar"
+    }
+  };
+  var t = STRINGS[LANG] || STRINGS.en;
   var cap = function (s) { return s.charAt(0).toUpperCase() + s.slice(1); };
   var money = function (n) { return "$" + (n % 1 ? n.toFixed(2) : String(n)); };
   var usd = function (n) { return "$" + n.toFixed(2) + " USD"; };
@@ -65,13 +101,13 @@
     var close = function () {
       nav.classList.remove("is-open");
       toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-label", "Open menu");
+      toggle.setAttribute("aria-label", t.menuOpen);
       document.body.classList.remove("nav-open");
     };
     toggle.addEventListener("click", function () {
       var open = nav.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      toggle.setAttribute("aria-label", open ? t.menuClose : t.menuOpen);
       document.body.classList.toggle("nav-open", open);
     });
     nav.addEventListener("click", function (e) {
@@ -108,8 +144,8 @@
      the tag and the banner alike — paste the real G-XXXXXXXXXX to switch it on. */
   var GA_ID = "G-N83XVXKK7G";
   var CONSENT_KEY = "gc-consent";
-  var consent;
-  try { consent = localStorage.getItem(CONSENT_KEY); } catch (e) { consent = null; }
+  var choice;
+  try { choice = localStorage.getItem(CONSENT_KEY); } catch (e) { choice = null; }
 
   var startAnalytics = function () {
     if (document.getElementById("ga4")) return;
@@ -124,28 +160,27 @@
     window.gtag("config", GA_ID);
   };
 
-  if (GA_ID && consent === "yes") {
+  if (GA_ID && choice === "yes") {
     startAnalytics();
-  } else if (GA_ID && !consent) {
+  } else if (GA_ID && !choice) {
     var bar = document.createElement("div");
     bar.className = "consent";
     bar.setAttribute("role", "dialog");
-    bar.setAttribute("aria-label", "Cookie consent");
+    bar.setAttribute("aria-label", t.consentLink);
     bar.innerHTML =
-      '<div class="wrap"><p>Google Analytics counts visits: pages read, country, device. ' +
-      'Nothing is sold and no advertising profile is built. ' +
-      '<a href="https://policies.google.com/privacy" rel="noopener">What Google stores</a>.</p>' +
+      '<div class="wrap"><p>' + t.consentNote + " " +
+      '<a href="https://policies.google.com/privacy" rel="noopener">' + t.consentLink + "</a>.</p>" +
       '<div class="consent-actions">' +
-      '<button type="button" class="btn" data-consent="no">Decline</button>' +
-      '<button type="button" class="btn btn--acid" data-consent="yes">Accept</button>' +
+      '<button type="button" class="btn" data-consent="no">' + t.decline + "</button>" +
+      '<button type="button" class="btn btn--acid" data-consent="yes">' + t.accept + "</button>" +
       "</div></div>";
     document.body.appendChild(bar);
     bar.addEventListener("click", function (e) {
-      var choice = e.target.closest("[data-consent]");
-      if (!choice) return;
-      try { localStorage.setItem(CONSENT_KEY, choice.dataset.consent); } catch (err) {}
+      var picked = e.target.closest("[data-consent]");
+      if (!picked) return;
+      try { localStorage.setItem(CONSENT_KEY, picked.dataset.consent); } catch (err) {}
       bar.remove();
-      if (choice.dataset.consent === "yes") startAnalytics();
+      if (picked.dataset.consent === "yes") startAnalytics();
     });
   }
 

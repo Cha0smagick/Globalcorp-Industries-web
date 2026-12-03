@@ -65,6 +65,28 @@ docs/architecture.md     How the pieces fit and why
 docs/seo-baseline.md     Measured search baseline and open items
 ```
 
+## Idiomas
+
+| Idioma | Ruta | `lang` | hreflang |
+|---|---|---|---|
+| Inglés | `/` | `en` | `en` + `x-default` |
+| Español | `/es/` | `es` | `es` |
+| Portugués (Brasil) | `/pt/` | `pt-BR` | `pt-BR` |
+
+Las tres versiones se enlazan entre sí con `hreflang` recíproco y viven en el `sitemap.xml`
+con `xhtml:link`. Los precios se mantienen en USD; Hotmart convierte en el checkout.
+
+`/es/` y `/pt/` se generan con `tools/build-i18n.js` (traducción automática + correcciones
+manuales en el objeto `FIXES`). No forman parte del despliegue: el sitio sigue siendo archivos
+estáticos. Si cambias el copy inglés, vuelve a lanzarlo:
+
+```
+node tools/build-i18n.js . run
+```
+
+El selector de idioma está en la cabecera, con banderas en SVG inline y `aria-current`. Es
+HTML puro: funciona sin JavaScript.
+
 ## Conventions
 
 - **Catalogue facts live in one place.** `CATALOG` at the top of `assets/js/main.js` holds the
