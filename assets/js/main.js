@@ -39,7 +39,8 @@
       consentNote: "Google Analytics counts visits: pages read, country, device. Nothing is sold and no advertising profile is built.",
       consentLink: "What Google stores",
       decline: "Decline",
-      accept: "Accept"
+      accept: "Accept",
+      cookieSettings: "Cookie settings"
     },
     es: {
       menuOpen: "Abrir menú",
@@ -47,7 +48,8 @@
       consentNote: "Google Analytics cuenta las visitas: páginas leídas, país, dispositivo. No se vende nada y no se construye un perfil publicitario.",
       consentLink: "Qué guarda Google",
       decline: "Rechazar",
-      accept: "Aceptar"
+      accept: "Aceptar",
+      cookieSettings: "Configuración de cookies"
     },
     pt: {
       menuOpen: "Abrir menu",
@@ -55,7 +57,8 @@
       consentNote: "O Google Analytics conta as visitas: páginas lidas, país, dispositivo. Nada é vendido e nenhum perfil publicitário é criado.",
       consentLink: "O que o Google guarda",
       decline: "Recusar",
-      accept: "Aceitar"
+      accept: "Aceitar",
+      cookieSettings: "Configuração de cookies"
     }
   };
   var t = STRINGS[LANG] || STRINGS.en;
@@ -182,6 +185,20 @@
       bar.remove();
       if (picked.dataset.consent === "yes") startAnalytics();
     });
+  }
+
+  /* let a visitor change their mind; the control only exists where the consent does */
+  var footerLine = document.querySelector(".footer-bottom > span");
+  if (GA_ID && footerLine) {
+    var reset = document.createElement("a");
+    reset.href = "#";
+    reset.textContent = " · " + t.cookieSettings;
+    reset.addEventListener("click", function (e) {
+      e.preventDefault();
+      try { localStorage.removeItem(CONSENT_KEY); } catch (err) {}
+      location.reload();
+    });
+    footerLine.appendChild(reset);
   }
 
   /* reference number: GRC-YYYYMMDD-HHMM, generated locally */

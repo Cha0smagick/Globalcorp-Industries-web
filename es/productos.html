@@ -124,6 +124,7 @@
     
     
     
+    
     <div class="lang-switch"><a href="/es/productos.html" hreflang="es" lang="es" title="Español" aria-current="page"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="1" fill="#FCD116"/><rect y="1" width="3" height=".5" fill="#003893"/><rect y="1.5" width="3" height=".5" fill="#CE1126"/></svg><span>ES</span></a><a href="/pt/productos.html" hreflang="pt-BR" lang="pt-BR" title="Português"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#009C3B"/><path d="M1.5 .18 L2.82 1 L1.5 1.82 L.18 1Z" fill="#FFDF00"/><circle cx="1.5" cy="1" r=".44" fill="#002776"/></svg><span>PT</span></a><a href="/productos.html" hreflang="en" lang="en" title="English"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#fff"/><g fill="#B22234"><rect width="3" height=".154"/><rect y=".308" width="3" height=".154"/><rect y=".615" width="3" height=".154"/><rect y=".923" width="3" height=".154"/><rect y="1.231" width="3" height=".154"/><rect y="1.538" width="3" height=".154"/><rect y="1.846" width="3" height=".154"/></g><rect width="1.2" height="1.077" fill="#3C3B6E"/></svg><span>EN</span></a></div>
     </nav>
   </div>
@@ -178,7 +179,7 @@
         <ul class="doctrine">
           <li>
             <span class="num">↓</span>
-            <div><h3>Procedencia, adjunto.</h3><p><code>source</code>, <code>source_doc_id</code> y <code>data_hash</code> viaja con cada disco. Puede volver a derivar el número sin preguntarnos.</p></div>
+            <div><h3>Procedencia, adjunto.</h3><p><code>source</code>, <code>source_doc_id</code> y <code>data_hash</code> viajan con cada registro. Puedes volver a derivar el número sin preguntarnos.</p></div>
           </li>
           <li>
             <span class="num">↓</span>
@@ -186,14 +187,14 @@
           </li>
           <li>
             <span class="num">↓</span>
-            <div><h3>Límites, publicado.</h3><p>SLS puntúa intentos completos, no trucos individuales. J1 a J5 son posiciones de panel, no personas. El bloque superior existe en 945 resultados; el resto estan marcados <code>counted_known=false</code>.</p></div>
+            <div><h3>Límites, publicado.</h3><p>SLS puntúa intentos completos, no trucos individuales. J1 a J5 son posiciones de panel, no personas. El bloque superior existe en 945 resultados; el resto está marcado <code>counted_known=false</code>.</p></div>
           </li>
         </ul>
       </div>
 
       <div class="callout" style="margin-top:36px">
         <p class="mono" style="margin-bottom:10px">Estado de la documentación</p>
-        <p>Se publica ahora. Hasta que esté completo, este instrumento no estará listo para una dependencia de producción.</p>
+        <p>En publicación. Hasta que esté completo, este instrumento no estará listo para una dependencia de producción.</p>
       </div>
     </div>
   </section>
@@ -228,19 +229,19 @@
         <div class="grid-2" style="border-color:var(--line)">
           <div class="card" style="gap:10px">
             <span class="mono">Partidos</span>
-            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/coincidencias · /coincidencias/{id} · /coincidencias/{id}/eventos</p>
+            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/matches · /matches/{id} · /matches/{id}/events</p>
           </div>
           <div class="card" style="gap:10px">
             <span class="mono">equipos</span>
-            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/equipos · /equipos/{id}/estadísticas · /equipos/{id}/form · /equipos/{id}/partidos · /equipos/{id}/jugadores</p>
+            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/teams · /teams/{id}/stats · /teams/{id}/form · /teams/{id}/matches · /teams/{id}/players</p>
           </div>
           <div class="card" style="gap:10px">
             <span class="mono">Competiciones</span>
-            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/competiciones · /competiciones/{id}/clasificación · /competiciones/{id}/partidos · /competiciones/{id}/equipos</p>
+            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/competitions · /competitions/{id}/standings · /competitions/{id}/matches · /competitions/{id}/teams</p>
           </div>
           <div class="card" style="gap:10px">
             <span class="mono">Players &amp; system</span>
-            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/jugadores · /jugadores/{id} · /jugadores/{id}/estads · /compare · /estads · /salud · /precios</p>
+            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/players · /players/{id} · /players/{id}/stats · /compare · /stats · /health · /pricing</p>
           </div>
         </div>
       </div>
@@ -307,7 +308,7 @@
         </div>
         <div class="card" style="gap:10px">
           <h3 style="font-size:1.02rem;font-weight:600">¿Qué es la API de información de All Football Soccer?</h3>
-          <p>Una API REST con más de 168 868 partidos en 585 competiciones y 19 512 equipos, desde 1872 hasta 2028, en 25 puntos finales. No conlleva probabilidades reales ni objetivos esperados.</p>
+          <p>Una API REST con más de 168 868 partidos en 585 competiciones y 19 512 equipos, desde 1872 hasta 2028, en 25 endpoints. No incluye cuotas en vivo ni goles esperados.</p>
         </div>
         <div class="card" style="gap:10px">
           <h3 style="font-size:1.02rem;font-weight:600">¿De dónde provienen los datos?</h3>
@@ -315,7 +316,7 @@
         </div>
         <div class="card" style="gap:10px">
           <h3 style="font-size:1.02rem;font-weight:600">¿Cuánto cuesta?</h3>
-          <p>Ambos instrumentos comienzan en USD 0 por mes en RapidAPI. Los niveles SLS son $0, $9,99, $49 y $199; Los niveles de fútbol cuestan $0, $29,99, $79 y $199. La facturación está a cargo de RapidAPI.</p>
+          <p>Ambos instrumentos comienzan en USD 0 por mes en RapidAPI. Los niveles de SLS son $0, $9.99, $49 y $199; los de fútbol, $0, $29.99, $79 y $199. La facturación está a cargo de RapidAPI.</p>
         </div>
         <div class="card" style="gap:10px">
           <h3 style="font-size:1.02rem;font-weight:600">¿Cuáles son los límites?</h3>
@@ -323,7 +324,7 @@
         </div>
         <div class="card" style="gap:10px">
           <h3 style="font-size:1.02rem;font-weight:600">¿Están los datos actualizados?</h3>
-          <p><code>GET /health</code> regresa <code>last_sync</code>. Verifique la fecha antes de suscribirse; si es viejo no pagues.</p>
+          <p><code>GET /health</code> regresa <code>last_sync</code>. Comprueba la fecha antes de suscribirte; si está desactualizada, no pagues.</p>
         </div>
       </div>
     </div>

@@ -186,6 +186,7 @@ async function translateText(html, lang) {
     const raw = p.trim();
     if (raw.length < 2 || raw.includes("&")) continue;   // entities and fragments: leave alone
     if (!/[A-Za-z]/.test(raw)) continue;
+    if (/^\/[A-Za-z0-9_{}\/.-]+(\s*·\s*\/[A-Za-z0-9_{}\/.-]*)+$/.test(raw)) continue; // API paths
     const out = await tr(raw, lang);
     if (out !== raw) parts[i] = p.replace(raw, out);
   }
@@ -286,7 +287,23 @@ const FIXES = {
     ["</strong>. la biblioteca es", "</strong>. La biblioteca es"],
     ["Manojo · ", "Pack · "],
     [" vivir · 0 con un muro de pago", " en vivo · 0 con paywall"],
-    ["Vendido por Hotmart", "Vendido por Hotmart"]
+    ["Every market is full of people mid-passage. El marketing llega con un folleto; La antropología llega con un método.", "Todo mercado está lleno de gente a mitad de un tránsito. El marketing llega con un folleto; la antropología llega con un método."],
+    ["No 10.000 dólares. 103,73 dólares en 28 días", "No 10.000 dólares al mes. 103,73 dólares en 28 días"],
+    ["viaja con cada disco. Puede volver a derivar el número sin preguntarnos.", "viajan con cada registro. Puedes volver a derivar el número sin preguntarnos."],
+    ["el resto estan marcados", "el resto está marcado"],
+    ["No conlleva probabilidades reales ni objetivos esperados.", "No incluye cuotas en vivo ni goles esperados."],
+    ["Verifique la fecha antes de suscribirse; si es viejo no pagues.", "Comprueba la fecha antes de suscribirte; si está desactualizada, no pagues."],
+    ["la junta pública de SLS API", "el tablero público de la API de SLS"],
+    ["Sin cuenta, no se puede subir a un servidor.", "Sin cuenta y sin subir nada a un servidor."],
+    ["quince días naturales", "quince días calendario"],
+    ["Poker 52 · La tribu ya ha decidido · La brecha de respuesta", "Poker 52 · The Tribe Already Decided · The Response Gap"],
+    ["El negocio de 100 dólares al mes · Antropología oscura", "How to Build a $100-a-Month Business · Dark Anthropology"],
+    ["USD 59,00 frente a USD 83,87", "USD 59.00 frente a USD 83.87"],
+    ["puede verificar usted mismo", "puedes verificar tú mismo"],
+    ["Los niveles SLS son $0, $9,99, $49 y $199; Los niveles de fútbol cuestan $0, $29,99, $79 y $199.", "Los niveles de SLS son $0, $9.99, $49 y $199; los de fútbol, $0, $29.99, $79 y $199."],
+    ["Veinticinco puntos finales.", "25 endpoints."],
+    ["en 25 puntos finales", "en 25 endpoints"],
+    ["Se publica ahora. Hasta que esté completo", "En publicación. Hasta que esté completo"]
   ],
   pt: [
     ["A Biblioteca do Operador - tudo ", "A Biblioteca do Operador: os "],
@@ -294,7 +311,20 @@ const FIXES = {
     ["O <span data-figure=\"books\">cinco</span> livros nesta página", "Os <span data-figure=\"books\">cinco</span> livros nesta página"],
     ["Comprei um por um, o <span data-figure=\"books\">cinco</span> custo dos títulos", "Comprados um por um, os <span data-figure=\"books\">cinco</span> títulos custam"],
     [" ao vivo · 0 com acesso pago", " no ar · 0 com paywall"],
-    ["02 — Catálogo", "02 — Catálogo"]
+    ["O desporto foi o primeiro", "O esporte foi o primeiro"],
+    ["não faz licitações para obras", "não faz propostas para projetos"],
+    ["viajar com cada registro. Você pode derivar novamente o número sem nos perguntar.", "viajam com cada registro. Você pode derivar o número de novo sem nos perguntar."],
+    ["Não carrega probabilidades ao vivo e nem gols esperados.", "Não inclui odds ao vivo nem gols esperados."],
+    ["se for antigo, não pague", "se estiver desatualizada, não pague"],
+    ["Não $ 10.000.", "Não US$ 10.000."],
+    ["Poker 52 · A tribo já decidiu · A lacuna de resposta", "Poker 52 · The Tribe Already Decided · The Response Gap"],
+    ["O negócio de US$ 100 por mês · Antropologia obscura", "How to Build a $100-a-Month Business · Dark Anthropology"],
+    ["US$ 59,00 contra US$ 83,87", "USD 59.00 contra USD 83.87"],
+    ["RITO – reconhecer", "RITE — reconhecer"],
+    ["Sendo publicado agora.", "Em publicação."],
+    ["Vinte e cinco pontos finais.", "25 endpoints."],
+    ["em 25 endpoints", "em 25 endpoints"],
+    ["Uma bela superfície sobre um conjunto de dados fino", "Uma bela superfície sobre dados rasos"]
   ]
 };
 

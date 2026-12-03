@@ -124,6 +124,7 @@
     
     
     
+    
     <div class="lang-switch"><a href="/es/productos.html" hreflang="es" lang="es" title="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="1" fill="#FCD116"/><rect y="1" width="3" height=".5" fill="#003893"/><rect y="1.5" width="3" height=".5" fill="#CE1126"/></svg><span>ES</span></a><a href="/pt/productos.html" hreflang="pt-BR" lang="pt-BR" title="Português" aria-current="page"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#009C3B"/><path d="M1.5 .18 L2.82 1 L1.5 1.82 L.18 1Z" fill="#FFDF00"/><circle cx="1.5" cy="1" r=".44" fill="#002776"/></svg><span>PT</span></a><a href="/productos.html" hreflang="en" lang="en" title="English"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#fff"/><g fill="#B22234"><rect width="3" height=".154"/><rect y=".308" width="3" height=".154"/><rect y=".615" width="3" height=".154"/><rect y=".923" width="3" height=".154"/><rect y="1.231" width="3" height=".154"/><rect y="1.538" width="3" height=".154"/><rect y="1.846" width="3" height=".154"/></g><rect width="1.2" height="1.077" fill="#3C3B6E"/></svg><span>EN</span></a></div>
     </nav>
   </div>
@@ -178,7 +179,7 @@
         <ul class="doctrine">
           <li>
             <span class="num">↓</span>
-            <div><h3>Proveniência, em anexo.</h3><p><code>source</code>, <code>source_doc_id</code> e <code>data_hash</code> viajar com cada registro. Você pode derivar novamente o número sem nos perguntar.</p></div>
+            <div><h3>Proveniência, em anexo.</h3><p><code>source</code>, <code>source_doc_id</code> e <code>data_hash</code> viajam com cada registro. Você pode derivar o número de novo sem nos perguntar.</p></div>
           </li>
           <li>
             <span class="num">↓</span>
@@ -193,7 +194,7 @@
 
       <div class="callout" style="margin-top:36px">
         <p class="mono" style="margin-bottom:10px">Status da documentação</p>
-        <p>Sendo publicado agora. Até que seja concluído, este instrumento não estará pronto para uma dependência de produção.</p>
+        <p>Em publicação. Até que seja concluído, este instrumento não estará pronto para uma dependência de produção.</p>
       </div>
     </div>
   </section>
@@ -228,7 +229,7 @@
         <div class="grid-2" style="border-color:var(--line)">
           <div class="card" style="gap:10px">
             <span class="mono">Partidas</span>
-            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/matches · /matches/{id} · /matches/{id}/eventos</p>
+            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/matches · /matches/{id} · /matches/{id}/events</p>
           </div>
           <div class="card" style="gap:10px">
             <span class="mono">Equipes</span>
@@ -236,11 +237,11 @@
           </div>
           <div class="card" style="gap:10px">
             <span class="mono">Competições</span>
-            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/competições · /competições/{id}/classificações · /competições/{id}/partidas · /competições/{id}/equipes</p>
+            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/competitions · /competitions/{id}/standings · /competitions/{id}/matches · /competitions/{id}/teams</p>
           </div>
           <div class="card" style="gap:10px">
             <span class="mono">Players &amp; system</span>
-            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/jogadores · /jogadores/{id} · /jogadores/{id}/estatísticas · /comparar · /estatísticas · /saúde · /preço</p>
+            <p class="mono" style="color:var(--white);letter-spacing:.04em;text-transform:none;line-height:2">/players · /players/{id} · /players/{id}/stats · /compare · /stats · /health · /pricing</p>
           </div>
         </div>
       </div>
@@ -307,7 +308,7 @@
         </div>
         <div class="card" style="gap:10px">
           <h3 style="font-size:1.02rem;font-weight:600">O que é a API All Football Soccer Info?</h3>
-          <p>Uma API REST com mais de 168.868 partidas em 585 competições e 19.512 equipes, de 1872 a 2028, em 25 endpoints. Não carrega probabilidades ao vivo e nem gols esperados.</p>
+          <p>Uma API REST com mais de 168.868 partidas em 585 competições e 19.512 equipes, de 1872 a 2028, em 25 endpoints. Não inclui odds ao vivo nem gols esperados.</p>
         </div>
         <div class="card" style="gap:10px">
           <h3 style="font-size:1.02rem;font-weight:600">De onde vêm os dados?</h3>
@@ -323,7 +324,7 @@
         </div>
         <div class="card" style="gap:10px">
           <h3 style="font-size:1.02rem;font-weight:600">Os dados são recentes?</h3>
-          <p><code>GET /health</code> retorna <code>last_sync</code>. Verifique a data antes de assinar; se for antigo, não pague.</p>
+          <p><code>GET /health</code> retorna <code>last_sync</code>. Verifique a data antes de assinar; se estiver desatualizada, não pague.</p>
         </div>
       </div>
     </div>

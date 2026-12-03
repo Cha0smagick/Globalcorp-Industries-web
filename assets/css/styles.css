@@ -656,6 +656,9 @@ code {
 .consent-actions { display: flex; gap: 10px; }
 .consent-actions .btn { padding: 11px 20px; }
 
+.footer-bottom a { color: var(--dim); border-bottom: 1px solid var(--line); }
+.footer-bottom a:hover { color: var(--acid); border-bottom-color: var(--acid); }
+
 /* --- footer --------------------------------------------------------------- */
 .site-footer {
   border-top: 1px solid var(--line);
