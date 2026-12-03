@@ -150,4 +150,34 @@
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://globalcorpcompany.com/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalcorpcompany.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globalcorpcompany.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globalcorpcompany.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalcorpcompany.com/privacy.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://globalcorpcompany.com/es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalcorpcompany.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globalcorpcompany.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globalcorpcompany.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalcorpcompany.com/privacy.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://globalcorpcompany.com/pt/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalcorpcompany.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globalcorpcompany.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://globalcorpcompany.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalcorpcompany.com/privacy.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>

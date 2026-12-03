@@ -6,7 +6,7 @@ const path = require("path");
 const DIR = process.argv[2];
 const MODE = process.argv[3] || "dry"; // dry | run
 const SITE = "https://globalcorpcompany.com";
-const PAGES = ["index.html", "productos.html", "books.html", "tools.html", "contacto.html"];
+const PAGES = ["index.html", "productos.html", "books.html", "tools.html", "contacto.html", "privacy.html"];
 const TARGETS = { es: "es", pt: "pt" };
 
 /* Native rewrite, written by hand. Takes priority over the machine for every
@@ -272,21 +272,24 @@ const TITLES = {
     "productos.html": "Data instruments — football &amp; sabermetrics APIs",
     "books.html": "Books by Alejandro Quintero Ruiz",
     "tools.html": "Free instruments — twelve tools, no sign-up",
-    "contacto.html": "Contact — Globalcorp Company"
+    "contacto.html": "Contact — Globalcorp Company",
+    "privacy.html": "Privacy — Globalcorp Company"
   },
   es: {
     "index.html": "Globalcorp Company — instrumentos de datos con procedencia",
     "productos.html": "Instrumentos de datos — APIs de fútbol y sabermetría",
     "books.html": "Libros de Alejandro Quintero Ruiz",
     "tools.html": "Instrumentos gratis — doce herramientas, sin registro",
-    "contacto.html": "Contacto — Globalcorp Company"
+    "contacto.html": "Contacto — Globalcorp Company",
+    "privacy.html": "Privacidad — Globalcorp Company"
   },
   pt: {
     "index.html": "Globalcorp Company — instrumentos de dados com procedência",
     "productos.html": "Instrumentos de dados — APIs de futebol e sabermetria",
     "books.html": "Livros de Alejandro Quintero Ruiz",
     "tools.html": "Instrumentos grátis — doze ferramentas, sem cadastro",
-    "contacto.html": "Contato — Globalcorp Company"
+    "contacto.html": "Contato — Globalcorp Company",
+    "privacy.html": "Privacidade — Globalcorp Company"
   }
 };
 

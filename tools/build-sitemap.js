@@ -1,12 +1,12 @@
 const fs = require("fs");
 const dir = process.argv[2];
 const SITE = "https://globalcorpcompany.com";
-const PAGES = ["index.html", "productos.html", "books.html", "tools.html", "contacto.html"];
+const PAGES = ["index.html", "productos.html", "books.html", "tools.html", "contacto.html", "privacy.html"];
 const LAST = "2026-12-03";
 const urlFor = (lang, page) => lang === "en"
   ? (page === "index.html" ? "/" : "/" + page)
   : "/" + lang + "/" + (page === "index.html" ? "" : page);
-const PR = { "index.html": "1.0", "productos.html": "0.9", "books.html": "0.9", "tools.html": "0.7", "contacto.html": "0.4" };
+const PR = { "index.html": "1.0", "productos.html": "0.9", "books.html": "0.9", "tools.html": "0.7", "contacto.html": "0.4", "privacy.html": "0.3" };
 
 const out = ['<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'];

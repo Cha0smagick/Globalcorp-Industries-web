@@ -31,6 +31,7 @@ that long to appear even after the push succeeds.
 | `books.html` | The five books: author, imprint, price, Hotmart checkout, bundle offer |
 | `tools.html` | The free perimeter: 12 live tools, no account, no paywall |
 | `contacto.html` | Contact form. Builds a reference (`GRC-YYYYMMDD-HHMM`) and opens the visitor's mail client. Nothing is stored server-side |
+| `privacy.html` | Privacy notice: controller, what is collected, cookies, purchases, rights |
 | `servicios.html` | Retired URL. Meta-refresh stub to `productos.html`, `noindex` |
 | `404.html` | Standalone error page, `noindex` |
 

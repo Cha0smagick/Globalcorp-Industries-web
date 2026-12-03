@@ -128,6 +128,8 @@
     
     
     
+    
+    
     <div class="lang-switch"><a href="/es/productos.html" hreflang="es" lang="es" title="Español" aria-current="page"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="1" fill="#FCD116"/><rect y="1" width="3" height=".5" fill="#003893"/><rect y="1.5" width="3" height=".5" fill="#CE1126"/></svg><span>ES</span></a><a href="/pt/productos.html" hreflang="pt-BR" lang="pt-BR" title="Português"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#009C3B"/><path d="M1.5 .18 L2.82 1 L1.5 1.82 L.18 1Z" fill="#FFDF00"/><circle cx="1.5" cy="1" r=".44" fill="#002776"/></svg><span>PT</span></a><a href="/productos.html" hreflang="en" lang="en" title="English"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#fff"/><g fill="#B22234"><rect width="3" height=".154"/><rect y=".308" width="3" height=".154"/><rect y=".615" width="3" height=".154"/><rect y=".923" width="3" height=".154"/><rect y="1.231" width="3" height=".154"/><rect y="1.538" width="3" height=".154"/><rect y="1.846" width="3" height=".154"/></g><rect width="1.2" height="1.077" fill="#3C3B6E"/></svg><span>EN</span></a></div>
     </nav>
   </div>
@@ -265,6 +267,66 @@
     </div>
   </section>
 
+  <!-- HOW TO CALL IT -->
+  <section class="band" id="call">
+    <div class="wrap">
+      <h2 class="sec-head"><span class="mono">Acceso — REST</span></h2>
+      <h2 class="h-section" style="max-width:20ch;margin-bottom:clamp(30px,4vw,48px)">Una clave, una cabecera de host, JSON de vuelta.</h2>
+
+      <div class="grid-2" style="border-color:var(--line)">
+        <div class="card" style="gap:12px">
+          <span class="mono">Transporte</span>
+          <p>Solo HTTPS, respuestas JSON y ningún SDK obligatorio. Los dos instrumentos se sirven por RapidAPI, que emite la clave, la URL base y la cabecera de host de cada uno en su ficha.</p>
+          <p class="mono" style="font-size:.6rem;color:var(--dim)">Al mes · USD · facturado por RapidAPI</p>
+        </div>
+        <div class="card" style="gap:12px">
+          <span class="mono">Una llamada, completa</span>
+          <p class="mono" style="color:var(--white);letter-spacing:.02em;text-transform:none;line-height:2">OBTENER /competiciones/{id}/partidos<br>X-RapidAPI-Key: &lt;your key&gt;<br>X-RapidAPI-Host: &lt;from the listing&gt;</p>
+          <p>No hace falta nada más: ni OAuth, ni payload firmado, ni sesión.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:clamp(40px,5vw,64px)">
+        <span class="mono" style="display:block;margin-bottom:18px">Qué lleva cada registro</span>
+        <ul class="doctrine">
+          <li>
+            <span class="num">01</span>
+            <div>
+              <h3><code>source</code></h3>
+              <p>La organización de la que sale la cifra. No «nuestra base de datos»: el organismo que la publicó.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div>
+              <h3><code>source_doc_id</code></h3>
+              <p>El identificador del documento del que se leyó el número, para que el rastro termine en algo que puedas pedir.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div>
+              <h3><code>data_hash</code></h3>
+              <p>Un hash del registro tal como se ingirió. Recalcula el número, aplícale hash, compara. Si difiere, el registro cambió y puedes demostrarlo.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <div>
+              <h3><code>sample_size</code> e intervalos</h3>
+              <p>La n detrás de una métrica y un intervalo de confianza cuando la métrica lo admite. Cuando n es pequeño, el intervalo lo dice en vez de esconderlo.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="callout" style="margin-top:36px">
+        <p class="mono" style="margin-bottom:10px">Cuando un bloque no se contó</p>
+        <p>Algunos resultados llegan sin una hoja primaria detrás. Esos registros se marcan <code>counted_known=false</code> en lugar de presentarse como completos. Filtra por ese campo antes de agregar.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- PRICING -->
   <section class="band" id="pricing">
     <div class="wrap">
@@ -361,6 +423,7 @@
           <a  href="/es/#synergy">Sinergia</a>
           <a  href="/es/#doctrine">Doctrina</a>
           <a  href="/es/contacto.html">Contacto</a>
+          <a  href="/es/privacy.html">Privacidad</a>
         </div>
       </div>
     </div>
