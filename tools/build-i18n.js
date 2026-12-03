@@ -9,6 +9,21 @@ const SITE = "https://globalcorpcompany.com";
 const PAGES = ["index.html", "productos.html", "books.html", "tools.html", "contacto.html"];
 const TARGETS = { es: "es", pt: "pt" };
 
+/* Native rewrite, written by hand. Takes priority over the machine for every
+   string it covers; anything missing still falls back to Google. */
+const NATIVE = {};
+for (const file of fs.readdirSync(__dirname).filter((f) => /^i18n-native.*\.json$/.test(f))) {
+  const part = JSON.parse(fs.readFileSync(path.join(__dirname, file), "utf8"));
+  for (const lang of Object.keys(part)) {
+    NATIVE[lang] = Object.assign(NATIVE[lang] || {}, part[lang]);
+  }
+}
+const NATIVE_IDX = {};
+for (const l of Object.keys(NATIVE)) {
+  NATIVE_IDX[l] = {};
+  for (const k of Object.keys(NATIVE[l])) NATIVE_IDX[l][k.replace(/\s+/g, " ").trim()] = NATIVE[l][k];
+}
+
 /* Strings the machine gets wrong or that carry the brand. Never sent to Google. */
 const OVERRIDES = {
   es: {
@@ -151,6 +166,8 @@ let calls = 0;
 async function tr(text, lang) {
   if (!text || !/[A-Za-z]/.test(text)) return text;
   if (KEEP.has(text.trim())) return text;
+  const nat = NATIVE_IDX[lang] && NATIVE_IDX[lang][text.replace(/\s+/g, " ").trim()];
+  if (nat) return nat;
   const ov = OVERRIDES[lang] && OVERRIDES[lang][text];
   if (ov !== undefined) return ov;
   const key = lang + "|" + text;
@@ -245,6 +262,33 @@ function rewritePaths(html, lang) {
     return all;
   });
 }
+
+const URL_FOR = null;
+
+/* Page titles carry entities, so they bypass the text-node pipeline and are set here. */
+const TITLES = {
+  en: {
+    "index.html": "Globalcorp Company — data instruments with provenance",
+    "productos.html": "Data instruments — football &amp; sabermetrics APIs",
+    "books.html": "Books by Alejandro Quintero Ruiz",
+    "tools.html": "Free instruments — twelve tools, no sign-up",
+    "contacto.html": "Contact — Globalcorp Company"
+  },
+  es: {
+    "index.html": "Globalcorp Company — instrumentos de datos con procedencia",
+    "productos.html": "Instrumentos de datos — APIs de fútbol y sabermetría",
+    "books.html": "Libros de Alejandro Quintero Ruiz",
+    "tools.html": "Instrumentos gratis — doce herramientas, sin registro",
+    "contacto.html": "Contacto — Globalcorp Company"
+  },
+  pt: {
+    "index.html": "Globalcorp Company — instrumentos de dados com procedência",
+    "productos.html": "Instrumentos de dados — APIs de futebol e sabermetria",
+    "books.html": "Livros de Alejandro Quintero Ruiz",
+    "tools.html": "Instrumentos grátis — doze ferramentas, sem cadastro",
+    "contacto.html": "Contato — Globalcorp Company"
+  }
+};
 
 const urlFor = (lang, page) => lang === "en"
   ? (page === "index.html" ? "/" : "/" + page)
@@ -364,6 +408,12 @@ function withCommon(html, page, lang) {
   // og:url + og:locale
   html = html.replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="' + SITE + urlFor(lang, page) + '">');
   html = html.replace(/(<\/head>)/, '<meta property="og:locale" content="' + (lang === "es" ? "es_CO" : lang === "pt" ? "pt_BR" : "en_US") + '">\n' + hreflangLinks(page) + "\n$1");
+  // titles: entities keep them out of the translation pipeline
+  const title = TITLES[lang] && TITLES[lang][page];
+  if (title) {
+    html = html.replace(/<title>[\s\S]*?<\/title>/, "<title>" + title + "</title>");
+    html = html.replace(/(<meta property="og:title" content=")[^"]*(">)/, (all, a, b) => a + title + b);
+  }
   // switcher inside the nav
   html = html.replace(/(<\/nav>)/, '<div class="lang-switch">' + switcher(page, lang) + "</div>\n    $1");
   return html;

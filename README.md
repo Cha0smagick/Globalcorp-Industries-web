@@ -76,9 +76,11 @@ docs/seo-baseline.md     Measured search baseline and open items
 Las tres versiones se enlazan entre sí con `hreflang` recíproco y viven en el `sitemap.xml`
 con `xhtml:link`. Los precios se mantienen en USD; Hotmart convierte en el checkout.
 
-`/es/` y `/pt/` se generan con `tools/build-i18n.js` (traducción automática + correcciones
-manuales en el objeto `FIXES`). No forman parte del despliegue: el sitio sigue siendo archivos
-estáticos. Si cambias el copy inglés, vuelve a lanzarlo:
+`/es/` y `/pt/` se generan con `tools/build-i18n.js`. El texto de las dos ediciones está
+escrito a mano en `tools/i18n-native.json` y `tools/i18n-native-2.json`: son la fuente de
+verdad. Google Translate solo cubre lo que falte, y `FIXES` corrige fragmentos que la máquina
+parte mal. No forma parte del despliegue: el sitio sigue siendo archivos estáticos. Si cambias
+el copy inglés, vuelve a lanzarlo:
 
 ```
 node tools/build-i18n.js . run
