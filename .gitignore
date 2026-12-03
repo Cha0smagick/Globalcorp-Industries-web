@@ -1,0 +1,14 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Local tooling and agent scratch space — never published
+.opencode/
+node_modules/
+.env
+.env.*
+
+# Python (used only for local static preview)
+__pycache__/

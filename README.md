@@ -1,120 +1,88 @@
 # Globalcorp Company — public site
 
-Static site (HTML + CSS + vanilla JS, no build step) for **Globalcorp Company**, a private
-software company in Bogotá, Colombia that builds and sells its own data products.
+Static site for **Globalcorp Company**, a private software company in Bogotá, Colombia that
+builds and sells its own data products: two RapidAPI data instruments and five books sold
+through Hotmart.
 
-## Live
+**Live:** https://globalcorpcompany.com/
 
-**https://globalcorpcompany.com/**
+No build step, no framework, no package manager. HTML, one stylesheet, one script.
 
-Canonical domain: `globalcorpcompany.com` (live, HTTPS enforced). All internal links are
-relative, so a domain switch only touches `canonical`, `og:url`, `og:image` and the future
-`sitemap.xml`.
+## Hosting
+
+GitHub Pages serves the `main` branch directly.
+
+| File | Purpose |
+|---|---|
+| `CNAME` | Pins the custom domain |
+| `.nojekyll` | Disables Jekyll. Everything committed is published, including folders starting with a dot — so internal notes must not live in this repo |
+| `robots.txt` | Crawl rules and the sitemap reference |
+| `sitemap.xml` | Five indexable URLs, updated by hand when pages are added |
+
+Pushing to `main` publishes. GitHub Pages caches assets for 10 minutes, so a change can take
+that long to appear even after the push succeeds.
 
 ## Pages
 
 | File | What it is |
 |---|---|
-| `index.html` | Home: positioning, paid instruments, publications, free perimeter, doctrine, synergy, position |
-| `productos.html` | Paid instruments: SLS Sabermetrics and All Football Soccer Info API — coverage, endpoints, limits, price tiers |
-| `books.html` | The five books, with author, imprint, price and Hotmart checkout links |
+| `index.html` | Home: positioning, paid instruments, publications, free perimeter, doctrine, synergy |
+| `productos.html` | Paid instruments: SLS Sabermetrics and All Football Soccer Info API — coverage, endpoints, limits |
+| `books.html` | The five books: author, imprint, price, Hotmart checkout, bundle offer |
 | `tools.html` | The free perimeter: 12 live tools, no account, no paywall |
-| `contacto.html` | Contact form. Generates a reference (`GRC-YYYYMMDD-HHMM`) and opens the visitor's own mail client. Nothing is stored server-side |
-| `servicios.html` | Retired page. Meta-refresh stub to `productos.html`, `noindex` |
+| `contacto.html` | Contact form. Builds a reference (`GRC-YYYYMMDD-HHMM`) and opens the visitor's mail client. Nothing is stored server-side |
+| `servicios.html` | Retired URL. Meta-refresh stub to `productos.html`, `noindex` |
 | `404.html` | Standalone error page, `noindex` |
+
+Pages sit at the repository root on purpose: every URL has already been indexed, and moving
+them into folders would force a reindex for nothing.
 
 ## Structure
 
 ```
-assets/css/styles.css    Design system — tokens, layout, components
+index.html               Home
+productos.html           Instruments
+books.html               Publications
+tools.html               Free perimeter
+contacto.html            Contact
+servicios.html           Retired-URL stub
+404.html                 Error page
+robots.txt               Crawl rules + sitemap pointer
+sitemap.xml              Indexable URLs
+CNAME                    Custom domain
+.nojekyll                Disable Jekyll
+
+assets/css/styles.css    Design system: tokens, layout, components
 assets/css/fonts.css     @font-face for the three self-hosted families
-assets/fonts/            3 variable woff2 files (58 KB total, latin subset)
-assets/js/main.js        Header, mobile nav, reveal, reference number, mailto composer
+assets/fonts/            3 woff2 files, latin subset
+assets/js/main.js        Catalogue figures, consent, analytics, header, nav, reveal, mailto
 assets/img/              Mark, favicon, app icons, OG card, book covers
-.github/workflows/       GitHub Pages deployment
+assets/img/books/        Cover art
+assets/img/marks/        Product marks
+assets/img/banners/      Campaign creatives for Hotmart ads — not referenced by the site
+
+docs/architecture.md     How the pieces fit and why
+docs/seo-baseline.md     Measured search baseline and open items
 ```
 
-## Deploy
+## Conventions
 
-Push to `main`. `.github/workflows/pages.yml` builds and publishes automatically.
+- **Catalogue facts live in one place.** `CATALOG` at the top of `assets/js/main.js` holds the
+  instrument count, the free-tool count, the bundle price and every book price. The markup
+  carries `data-figure` slots with the current value as a no-JS fallback; the script corrects
+  them on load and derives the bundle arithmetic. Never retype a count into a page.
+- **Structured data is static.** `index.html`, `productos.html` and `books.html` carry JSON-LD
+  in the head. A new book needs a matching `Book` entry there; that is deliberate, because
+  schema injected by JavaScript is not reliably read by crawlers.
+- **Analytics is consent-gated.** GA4 loads only after the visitor accepts; declining stores
+  nothing and loads nothing. The measurement ID is `GA_ID` in `assets/js/main.js`.
+- All internal links are relative, so a domain change only touches `canonical`, `og:url`,
+  `og:image` and the JSON-LD URLs.
+- UTF-8, LF, two-space indent (see `.editorconfig`).
 
-```
-checkout@v7 → configure-pages@v6 → upload-pages-artifact@v5 → deploy-pages@v5
-```
+## Campaign assets
 
-Settings → Pages → Source must be **GitHub Actions**. There is nothing to compile: no npm,
-no bundler, no `node_modules`. `.nojekyll` is present.
-
-Older action majors (checkout v4 / configure-pages v5 / upload-pages-artifact v3 /
-deploy-pages v4) fail silently at the deploy step. Keep them current.
-
-## Preview locally
-
-Any static server works, because there is no build:
-
-```bash
-npx serve .
-# or
-python -m http.server 8000
-```
-
-Opening `index.html` over `file://` also renders, but fonts and relative paths behave better
-over HTTP.
-
-## Design rules
-
-- **Mark:** a wireframe globe compressed between two closing jaws. Official since 2026-11-30.
-  `assets/img/mark.svg` for the header, `favicon.svg` for the tab, PNG icons for devices.
-- **Emblem:** two hands cradling the globe (`assets/img/emblem-hands.png`). Large use only —
-  Synergy section and social cards. Never a favicon: below 48 px it turns to mud.
-- **Palette:** `#050605` void, `#0A0C0A` panel, `#1E221E` hairline, `#F4F6F2` white,
-  `#8B948B` dim, **`#A8FF00` acid**. One accent, used in three to five places per page.
-- No shadows, no gradients, no rounded corners. Hairlines only.
-- **Type:** Space Grotesk 600 (display, tracking −0.04em), Instrument Sans 400/500 (body),
-  JetBrains Mono 400 (labels, figures, metadata). All self-hosted — the site makes **zero
-  third-party requests**.
-- Sections are numbered `01 — …` and carry a monospace label with a rule to the right edge.
-
-## Content rules
-
-- The tone is deliberate: declarative, cold, no adjectives, no exclamation marks, no emoji.
-- **Facts do not bend for tone.** Every figure on the site must be verifiable against RapidAPI
-  or Hotmart. A limit is published, never smoothed over.
-- Forbidden words: *empower, seamless, cutting-edge, unlock, journey, solutions, passionate,
-  elevate, in the ever-evolving landscape*.
-
-## Adding a product
-
-There is no CMS and no generator. A product is a card; a product page is a file.
-
-1. **Paid instrument or free tool:** copy an `<article class="card">` block in
-   `productos.html` or `tools.html`, change title, description, price and link.
-2. **Publication:** copy a `<div class="book">` block in `books.html`.
-3. **New page:** copy an existing page, keep the header/footer markup, change the
-   `<title>`, `<meta name="description">`, `canonical`, `og:*` tags and the section number.
-
-`shortcut: one HTML file per product, migrate to a generator past ~10 product pages.`
-
-## Links that must stay correct
-
-| Product | Destination |
-|---|---|
-| SLS Sabermetrics | `rapidapi.com/Cha0smagick/api/sls-sabermetrics/pricing` |
-| All Football Soccer Info API | `rapidapi.com/Cha0smagick/api/all-football-soccer-info-api/pricing` |
-| Poker 52 | `pay.hotmart.com/N108724985G` |
-| The Response Gap | `pay.hotmart.com/V106730857R` |
-
-RapidAPI has no public per-plan checkout URL (`/checkout` returns 404); `/pricing` is the
-deepest public purchase link. Hotmart links go straight to the checkout, never to the
-marketplace page — the producer account also sells unrelated titles that must not appear.
-
-## Not done yet
-
-- Legal pages (privacy policy, terms, cookies, accessibility) — required before the site can
-  be considered compliant.
-- Contact address is `globalcorpindustrieslimited@gmail.com`. It is a Gmail mailbox, not a
-  domain mailbox: no email service is attached to `globalcorpcompany.com` yet.
-- `sitemap.xml`, `robots.txt` `Sitemap:` line, per-page canonical audit.
-- Two repositories are not deployed and therefore absent from `/tools.html`:
-  `Aprende-a-jugar-poker-web` (Pages disabled, needs an Astro build) and `Donkey-punch`
-  (Pages disabled).
+`assets/img/banners/` holds 114 ad creatives (19 products × 6 sizes) that are pasted into
+Hotmart ad panels. They are not site assets and account for roughly 80% of the repository
+weight. Their URLs are already distributed, so they stay put; do not treat that folder as part
+of the site.
