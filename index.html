@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Globalcorp Company — data instruments with provenance</title>
-<meta name="description" content="Globalcorp Company builds data instruments that carry their own provenance. Every record ships with its source, its document ID and its hash. Where the data is thin, the instrument says so.">
+<meta name="description" content="Globalcorp Company builds data instruments that carry their own provenance: source, document ID and hash on every record. Where the data is thin, the site says so.">
 <link rel="canonical" href="https://globalcorpcompany.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Globalcorp Company">
@@ -19,6 +19,43 @@
 <link rel="preload" href="assets/fonts/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://globalcorpcompany.com/#organization",
+      "name": "Globalcorp Company",
+      "url": "https://globalcorpcompany.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://globalcorpcompany.com/assets/img/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "globalcorpindustrieslimited@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bogotá",
+        "addressCountry": "CO"
+      },
+      "sameAs": [
+        "https://github.com/Cha0smagick",
+        "https://rapidapi.com/Cha0smagick"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://globalcorpcompany.com/#website",
+      "url": "https://globalcorpcompany.com/",
+      "name": "Globalcorp Company",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://globalcorpcompany.com/#organization" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -101,7 +138,7 @@
 
   <section class="band" id="instruments">
     <div class="wrap">
-      <div class="sec-head"><span class="mono">02 — Instruments</span></div>
+      <h2 class="sec-head"><span class="mono">02 — Instruments</span></h2>
       <h2 class="h-section" style="max-width:20ch;margin-bottom:clamp(32px,4vw,56px)"><span data-figure="instruments">Two</span> are live. The rest are being built in the order they deserve.</h2>
 
       <div class="grid-2">
@@ -138,7 +175,7 @@
 
   <section class="band" id="publications">
     <div class="wrap">
-      <div class="sec-head"><span class="mono">03 — Publications</span></div>
+      <h2 class="sec-head"><span class="mono">03 — Publications</span></h2>
       <h2 class="h-section" style="max-width:22ch;margin-bottom:clamp(30px,4vw,48px)"><span data-figure="booksCap">Five</span> books. All systems, not encouragement.</h2>
 
       <div class="grid-2">
@@ -225,7 +262,7 @@
 
   <section class="band" id="perimeter">
     <div class="wrap">
-      <div class="sec-head"><span class="mono">04 — Perimeter</span></div>
+      <h2 class="sec-head"><span class="mono">04 — Perimeter</span></h2>
       <h2 class="h-section" style="max-width:23ch;margin-bottom:22px"><span data-figure="freeTools">Twelve</span> instruments are free. That is not generosity — it is recruitment.</h2>
       <p class="lede" style="max-width:52ch;margin-bottom:clamp(30px,4vw,48px)">Every one runs on the same discipline as the paid catalogue: a source, a stated limit, and a number you can check for yourself.</p>
 
@@ -252,7 +289,7 @@
 
   <section class="band" id="doctrine">
     <div class="wrap">
-      <div class="sec-head"><span class="mono">05 — Doctrine</span></div>
+      <h2 class="sec-head"><span class="mono">05 — Doctrine</span></h2>
       <h2 class="h-section" style="max-width:24ch;margin-bottom:clamp(32px,4vw,56px)">Three rules. They are not negotiable, and they are the reason the numbers hold.</h2>
 
       <ol class="doctrine">
@@ -283,7 +320,7 @@
 
   <section class="band" id="synergy">
     <div class="wrap">
-      <div class="sec-head"><span class="mono">06 — Synergy</span></div>
+      <h2 class="sec-head"><span class="mono">06 — Synergy</span></h2>
       <h2 class="h-section" style="max-width:25ch;margin-bottom:clamp(30px,4vw,48px)">Three layers. One substrate. Every product we ship makes the next one cheaper to build.</h2>
 
       <div class="layers">
@@ -325,7 +362,7 @@
 
   <section class="band" id="position">
     <div class="wrap">
-      <div class="sec-head"><span class="mono">07 — Position</span></div>
+      <h2 class="sec-head"><span class="mono">07 — Position</span></h2>
 
       <div class="statement">
         <h2 class="h-section">A private company that sells products, not favours.</h2>

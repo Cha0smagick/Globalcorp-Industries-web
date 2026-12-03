@@ -35,6 +35,7 @@
     booksCap: cap(word(CATALOG.books.length)),
     titles: String(CATALOG.books.length),
     freeTools: cap(word(CATALOG.freeTools)),
+    freeToolsNum: String(CATALOG.freeTools),
     listTotal: money(total),
     bundle: money(CATALOG.bundle),
     bundleUsd: usd(CATALOG.bundle),
