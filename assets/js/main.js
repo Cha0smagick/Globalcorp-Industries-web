@@ -40,7 +40,10 @@
       consentLink: "What Google stores",
       decline: "Decline",
       accept: "Accept",
-      cookieSettings: "Cookie settings"
+      cookieSettings: "Cookie settings",
+      leadSending: "Sending\u2026",
+      leadOk: "You are on the list.",
+      leadError: "That did not go through. Write to globalcorpindustrieslimited@gmail.com."
     },
     es: {
       menuOpen: "Abrir menú",
@@ -49,7 +52,10 @@
       consentLink: "Qué guarda Google",
       decline: "Rechazar",
       accept: "Aceptar",
-      cookieSettings: "Configuración de cookies"
+      cookieSettings: "Configuración de cookies",
+      leadSending: "Enviando…",
+      leadOk: "Estás en la lista.",
+      leadError: "No se envió. Escribe a globalcorpindustrieslimited@gmail.com."
     },
     pt: {
       menuOpen: "Abrir menu",
@@ -58,7 +64,10 @@
       consentLink: "O que o Google guarda",
       decline: "Recusar",
       accept: "Aceitar",
-      cookieSettings: "Configuração de cookies"
+      cookieSettings: "Configuração de cookies",
+      leadSending: "Enviando…",
+      leadOk: "Você está na lista.",
+      leadError: "Não foi enviado. Escreva para globalcorpindustrieslimited@gmail.com."
     }
   };
   var t = STRINGS[LANG] || STRINGS.en;
@@ -229,6 +238,42 @@
         "mailto:" + form.dataset.mailto +
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(body);
+    });
+  }
+
+  /* Newsletter. A static host cannot receive a POST, so the form relays through a
+     form service that forwards each address to the inbox. Nothing is stored here.
+     shortcut: forwards to an inbox, not a list manager — move to a real ESP past
+     ~100 subscribers, or the list dies in a mail thread. */
+  var LEAD_ENDPOINT = "https://formsubmit.co/ajax/" + ["globalcorpindustrieslimited", "gmail.com"].join("@");
+  var leadForm = document.querySelector("[data-lead-form]");
+  if (leadForm && LEAD_ENDPOINT) {
+    var leadStatus = leadForm.querySelector("[data-lead-status]");
+    var leadButton = leadForm.querySelector("button[type=submit]");
+    var say = function (msg) { if (leadStatus) leadStatus.textContent = msg; };
+    leadForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!leadForm.reportValidity()) return;
+      var address = new FormData(leadForm).get("email");
+      say(t.leadSending);
+      if (leadButton) leadButton.disabled = true;
+      fetch(LEAD_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({
+          email: address,
+          _subject: "Newsletter — " + location.host + location.pathname,
+          page: location.pathname
+        })
+      }).then(function (res) {
+        if (!res.ok) throw new Error("http " + res.status);
+        leadForm.reset();
+        say(t.leadOk);
+      }).catch(function () {
+        say(t.leadError);
+      }).then(function () {
+        if (leadButton) leadButton.disabled = false;
+      });
     });
   }
 })();
