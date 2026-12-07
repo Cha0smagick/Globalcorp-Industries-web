@@ -41,9 +41,7 @@
       decline: "Decline",
       accept: "Accept",
       cookieSettings: "Cookie settings",
-      leadSending: "Sending\u2026",
-      leadOk: "You are on the list.",
-      leadError: "That did not go through. Write to globalcorpindustrieslimited@gmail.com."
+      leadSent: "Your mail app should have opened. Send the message and you are on the list."
     },
     es: {
       menuOpen: "Abrir menú",
@@ -53,9 +51,7 @@
       decline: "Rechazar",
       accept: "Aceptar",
       cookieSettings: "Configuración de cookies",
-      leadSending: "Enviando…",
-      leadOk: "Estás en la lista.",
-      leadError: "No se envió. Escribe a globalcorpindustrieslimited@gmail.com."
+      leadSent: "Tu correo debería haberse abierto. Envía el mensaje y quedas en la lista."
     },
     pt: {
       menuOpen: "Abrir menu",
@@ -65,9 +61,7 @@
       decline: "Recusar",
       accept: "Aceitar",
       cookieSettings: "Configuração de cookies",
-      leadSending: "Enviando…",
-      leadOk: "Você está na lista.",
-      leadError: "Não foi enviado. Escreva para globalcorpindustrieslimited@gmail.com."
+      leadSent: "Seu e-mail deve ter aberto. Envie a mensagem e você está na lista."
     }
   };
   var t = STRINGS[LANG] || STRINGS.en;
@@ -241,39 +235,22 @@
     });
   }
 
-  /* Newsletter. A static host cannot receive a POST, so the form relays through a
-     form service that forwards each address to the inbox. Nothing is stored here.
-     shortcut: forwards to an inbox, not a list manager — move to a real ESP past
-     ~100 subscribers, or the list dies in a mail thread. */
-  var LEAD_ENDPOINT = "https://formsubmit.co/ajax/" + ["globalcorpindustrieslimited", "gmail.com"].join("@");
+  /* Newsletter: no server, no storage — the button opens the visitor's own mail
+     client, the same pattern the contact form already uses. Everything a relay
+     would add (a third party, a consent record, a data-transfer clause) is skipped
+     on purpose. shortcut: one click of friction, swap to an ESP form past ~50
+     subscribers. */
   var leadForm = document.querySelector("[data-lead-form]");
-  if (leadForm && LEAD_ENDPOINT) {
+  if (leadForm) {
     var leadStatus = leadForm.querySelector("[data-lead-status]");
-    var leadButton = leadForm.querySelector("button[type=submit]");
-    var say = function (msg) { if (leadStatus) leadStatus.textContent = msg; };
     leadForm.addEventListener("submit", function (e) {
       e.preventDefault();
       if (!leadForm.reportValidity()) return;
       var address = new FormData(leadForm).get("email");
-      say(t.leadSending);
-      if (leadButton) leadButton.disabled = true;
-      fetch(LEAD_ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({
-          email: address,
-          _subject: "Newsletter — " + location.host + location.pathname,
-          page: location.pathname
-        })
-      }).then(function (res) {
-        if (!res.ok) throw new Error("http " + res.status);
-        leadForm.reset();
-        say(t.leadOk);
-      }).catch(function () {
-        say(t.leadError);
-      }).then(function () {
-        if (leadButton) leadButton.disabled = false;
-      });
+      window.location.href = "mailto:" + leadForm.dataset.list +
+        "?subject=" + encodeURIComponent("SUBSCRIBE") +
+        "&body=" + encodeURIComponent("Add this address to the list: " + address);
+      if (leadStatus) leadStatus.textContent = t.leadSent;
     });
   }
 })();
