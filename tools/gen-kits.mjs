@@ -18,7 +18,7 @@ const PRODUCTS = [
   { prefix: "hundredmonth", id: "9135352", title: "How to Build a $100-a-Month Business", price: "9.99", slug: "hundred-a-month" },
   { prefix: "allpdfen", id: "8785404", title: "Bundle: All PDFs in English", price: "29.99", slug: "all-pdfs-en" },
   { prefix: "catholicon", id: "8664102", title: "Catholiconomicon", price: "19.99", slug: "catholiconomicon" },
-  { prefix: "cm", id: "8285438", title: "Chaos Magick Library — 10 titles", price: "67.00", slug: "chaos-magick-library" },
+  { prefix: "cm", id: "8285438", title: "Chaos Magick Library - 10 titles", price: "29.99", slug: "chaos-magick-library" },
   { prefix: "beginners", id: "8954232", title: "Chaos Magick for Absolute Beginners", price: "19.99", slug: "beginners" },
   { prefix: "codex", id: "8059331", title: "Codex Chaoticus", price: "19.99", slug: "codex-chaoticus" },
   { prefix: "goetia", id: "9079189", title: "Goetia: The 72 Spirits", price: "19.99", slug: "goetia" },
