@@ -1,4 +1,4 @@
-// Genera kits.html: una ficha por producto con sus seis banners para afiliados.
+﻿// Genera kits.html: una ficha por producto con sus seis banners para afiliados.
 // Sin dependencias. Ejecutar desde la raíz del sitio:
 //   node tools/gen-kits.mjs
 import { readdirSync, writeFileSync, existsSync } from "node:fs";
@@ -16,7 +16,7 @@ const PRODUCTS = [
   { prefix: "tb", id: "9135192", title: "The Tribe Already Decided", price: "19.00", slug: "tribe" },
   { prefix: "da", id: "9135703", title: "Dark Anthropology", price: "19.90", slug: "dark-anthropology" },
   { prefix: "hundredmonth", id: "9135352", title: "How to Build a $100-a-Month Business", price: "9.99", slug: "hundred-a-month" },
-  { prefix: "allpdfen", id: "8785404", title: "Bundle: All PDFs in English", price: "29.99", slug: "all-pdfs-en" },
+  { prefix: "allpdfen", id: "8785404", title: "Bundle: All PDFs in English", price: "19.99", slug: "all-pdfs-en" },
   { prefix: "catholicon", id: "8664102", title: "Catholiconomicon", price: "19.99", slug: "catholiconomicon" },
   { prefix: "cm", id: "8285438", title: "Chaos Magick Library - 10 titles", price: "29.99", slug: "chaos-magick-library" },
   { prefix: "beginners", id: "8954232", title: "Chaos Magick for Absolute Beginners", price: "19.99", slug: "beginners" },
