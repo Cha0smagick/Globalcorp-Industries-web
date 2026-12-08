@@ -9,6 +9,7 @@ const BANNERS = "assets/img/banners";
 
 // prefijo del archivo -> producto de Hotmart
 const PRODUCTS = [
+  { prefix: "money", id: "9184234", title: "Money Magick — Pricing Is the Ritual", price: "27.00", slug: "money-magick" },
   { prefix: "op", id: "9137590", title: "The Operator's Library — 5 titles", price: "59.00", slug: "operators-library" },
   { prefix: "pk", id: "9108389", title: "Poker 52 — The Statistical Method", price: "24.99", slug: "poker-52" },
   { prefix: "responsegap", id: "8121868", title: "The Response Gap", price: "9.99", slug: "response-gap" },
