@@ -52,7 +52,14 @@
     "The n behind a metric, and a confidence interval where the metric supports one. Where n is small, the interval says so instead of hiding it.": "La n detrás de una métrica y un intervalo de confianza cuando la métrica lo admite. Cuando n es pequeño, el intervalo lo dice en vez de esconderlo.",
     "When a block was not counted": "Cuando un bloque no se contó",
     "Some results arrive without a primary sheet behind them. Those records are flagged": "Algunos resultados llegan sin una hoja primaria detrás. Esos registros se marcan",
-    "instead of being presented as complete. Filter on that field before you aggregate.": "en lugar de presentarse como completos. Filtra por ese campo antes de agregar."
+    "instead of being presented as complete. Filter on that field before you aggregate.": "en lugar de presentarse como completos. Filtra por ese campo antes de agregar.",
+    "Open source": "Código abierto",
+    "vidscan": "vidscan",
+    "MIT": "MIT",
+    "Repository": "Repositorio",
+    "Gives an AI agent eyes on video without spending a token: objects, motion, tracks, on-screen text and scene cuts, computed on your machine. A Python CLI and an MCP server, installed from source. MIT for the code; the detector weights download at runtime under their own licence. Built and published by Globalcorp Company.": "Le da ojos a un agente de IA sobre vídeo sin gastar un token: objetos, movimiento, tracks, texto en pantalla y cortes de escena, calculado en tu máquina. Un CLI de Python y un servidor MCP; se instala desde el código fuente. MIT para el código; los pesos del detector se descargan en tiempo de ejecución bajo su propia licencia. Construido y publicado por Globalcorp Company.",
+    "Open source, for agents:": "Código abierto, para agentes:",
+    "gives an AI agent eyes on video, locally and free.": "le da ojos a un agente de IA sobre vídeo, en local y gratis."
   },
   "pt": {
     "Privacy · Rev. 2026-12": "Privacidade · Rev. 2026-12",
@@ -107,6 +114,13 @@
     "The n behind a metric, and a confidence interval where the metric supports one. Where n is small, the interval says so instead of hiding it.": "O n por trás de uma métrica e um intervalo de confiança quando a métrica permite. Quando n é pequeno, o intervalo avisa em vez de esconder.",
     "When a block was not counted": "Quando um bloco não foi contado",
     "Some results arrive without a primary sheet behind them. Those records are flagged": "Alguns resultados chegam sem uma planilha primária por trás. Esses registros são marcados",
-    "instead of being presented as complete. Filter on that field before you aggregate.": "em vez de apresentados como completos. Filtre por esse campo antes de agregar."
+    "instead of being presented as complete. Filter on that field before you aggregate.": "em vez de apresentados como completos. Filtre por esse campo antes de agregar.",
+    "Open source": "Código aberto",
+    "vidscan": "vidscan",
+    "MIT": "MIT",
+    "Repository": "Repositório",
+    "Gives an AI agent eyes on video without spending a token: objects, motion, tracks, on-screen text and scene cuts, computed on your machine. A Python CLI and an MCP server, installed from source. MIT for the code; the detector weights download at runtime under their own licence. Built and published by Globalcorp Company.": "Dá olhos a um agente de IA sobre vídeo sem gastar um token: objetos, movimento, tracks, texto na tela e cortes de cena, calculado na sua máquina. Um CLI em Python e um servidor MCP; instala-se a partir do código-fonte. MIT para o código; os pesos do detector são baixados em tempo de execução sob a própria licença. Construído e publicado pela Globalcorp Company.",
+    "Open source, for agents:": "Código aberto, para agentes:",
+    "gives an AI agent eyes on video, locally and free.": "dá olhos a um agente de IA sobre vídeo, local e grátis."
   }
 }
