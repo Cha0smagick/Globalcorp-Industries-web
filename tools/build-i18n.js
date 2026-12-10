@@ -1,12 +1,22 @@
-/* Builds /es/ and /pt/ from the English pages, and patches the English pages
-   with hreflang + the language switcher. Idempotent. */
+/* Builds /es/ and /pt/ from the English pages. The English pages are the input
+   and are never written: an earlier version also rewrote them, which added a
+   blank line per run and grew the files. A run must name the pages it may
+   touch, because a full rebuild re-translates hand-written copy that is not
+   recorded in the native JSON. `--all` is the deliberate override. */
 const fs = require("fs");
 const path = require("path");
 
 const DIR = process.argv[2];
 const MODE = process.argv[3] || "dry"; // dry | run
 const SITE = "https://globalcorpcompany.com";
-const PAGES = ["index.html", "productos.html", "books.html", "tools.html", "contacto.html", "privacy.html"];
+const ALL_PAGES = ["index.html", "productos.html", "books.html", "tools.html", "contacto.html", "privacy.html"];
+const ALL = process.argv.includes("--all");
+const PAGES = ALL ? ALL_PAGES : process.argv.slice(4).filter((a) => !a.startsWith("--"));
+if (MODE === "run" && !PAGES.length) {
+  console.error("Usage: node tools/build-i18n.js . run <page.html> [another.html] [--all]");
+  console.error("Pages: " + ALL_PAGES.join(", "));
+  process.exit(1);
+}
 const TARGETS = { es: "es", pt: "pt" };
 
 /* Native rewrite, written by hand. Takes priority over the machine for every
@@ -403,7 +413,7 @@ function withCommon(html, page, lang) {
   // idempotent: drop anything a previous run added
   html = html.replace(/\n<link rel="alternate" hreflang="[^"]*" href="[^"]*">/g, "");
   html = html.replace(/\n<meta property="og:locale" content="[^"]*">/g, "");
-  html = html.replace(/<div class="lang-switch">[\s\S]*?<\/div>/g, "");
+  html = html.replace(/\n[ \t]*<div class="lang-switch">[\s\S]*?<\/div>/g, "");
   // language attribute
   html = html.replace(/<html lang="[^"]*">/, '<html lang="' + (lang === "pt" ? "pt-BR" : lang === "es" ? "es" : "en") + '">');
   // canonical
@@ -422,6 +432,24 @@ function withCommon(html, page, lang) {
   return html;
 }
 
+/* Lines added and removed against what is already committed. A rebuild that
+   touches a page must say how much it rewrote, so a regression is visible in
+   the console instead of only in `git diff`. */
+function changeStats(next, prev) {
+  if (!fs.existsSync(prev)) return " (new file)";
+  const count = (text) => {
+    const m = new Map();
+    for (const line of text.split(/\r?\n/)) m.set(line, (m.get(line) || 0) + 1);
+    return m;
+  };
+  const a = count(fs.readFileSync(prev, "utf8"));
+  const b = count(next);
+  let added = 0, removed = 0;
+  for (const [line, n] of b) added += Math.max(0, n - (a.get(line) || 0));
+  for (const [line, n] of a) removed += Math.max(0, n - (b.get(line) || 0));
+  return " (+" + added + " -" + removed + ")";
+}
+
 (async () => {
   for (const page of PAGES) {
     const src = fs.readFileSync(path.join(DIR, page), "utf8");
@@ -434,16 +462,16 @@ function withCommon(html, page, lang) {
       html = alignFigures(html, src);
       for (const [from, to] of FIXES[lang] || []) html = html.split(from).join(to);
       html = html.replace(/[\u200b\u200c\u200d\ufeff]/g, "");
+      const out = path.join(DIR, lang, page);
       if (MODE !== "dry") {
-        const outDir = path.join(DIR, lang);
-        fs.mkdirSync(outDir, { recursive: true });
-        fs.writeFileSync(path.join(outDir, page), html);
+        fs.mkdirSync(path.join(DIR, lang), { recursive: true });
+        const stats = changeStats(html, out);
+        fs.writeFileSync(out, html);
+        console.log(`${lang}/${page}: written${stats}`);
+      } else {
+        console.log(`${lang}/${page}: dry`);
       }
-      console.log(`${lang}/${page}: ${MODE === "dry" ? "dry" : "written"}`);
     }
-    // English pages get hreflang + switcher too
-    let en = withCommon(src, page, "en");
-    if (MODE !== "dry") fs.writeFileSync(path.join(DIR, page), en);
   }
   if (MODE !== "dry") fs.writeFileSync(cacheFile, JSON.stringify(cache));
   console.log("calls: " + calls + ", cached entries: " + Object.keys(cache).length);

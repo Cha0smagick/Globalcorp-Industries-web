@@ -78,14 +78,21 @@ Las tres versiones se enlazan entre sí con `hreflang` recíproco y viven en el 
 con `xhtml:link`. Los precios se mantienen en USD; Hotmart convierte en el checkout.
 
 `/es/` y `/pt/` se generan con `tools/build-i18n.js`. El texto de las dos ediciones está
-escrito a mano en `tools/i18n-native.json` y `tools/i18n-native-2.json`: son la fuente de
-verdad. Google Translate solo cubre lo que falte, y `FIXES` corrige fragmentos que la máquina
-parte mal. No forma parte del despliegue: el sitio sigue siendo archivos estáticos. Si cambias
-el copy inglés, vuelve a lanzarlo:
+escrito a mano en `tools/i18n-native*.json`: son la fuente de verdad. Google Translate solo
+cubre lo que falte, y `FIXES` corrige fragmentos que la máquina parte mal. No forma parte del
+despliegue: el sitio sigue siendo archivos estáticos.
+
+Si cambias el copy inglés, regenera **solo la página que tocaste** y lee el recuento que imprime:
 
 ```
-node tools/build-i18n.js . run
+node tools/build-i18n.js . run tools.html
 ```
+
+El generador no reescribe las páginas inglesas y no acepta una tanda sin páginas: una
+regeneración completa (`--all`) vuelve a traducir a máquina cualquier cadena de `es/` o `pt/`
+que no esté en los JSON nativos, y eso ya borró copy escrito a mano una vez. Cada archivo se
+reporta con las líneas añadidas y quitadas (`+n -m`); `+0 -0` es lo que quieres ver cuando el
+cambio ya está aplicado a mano. Toda cadena nueva va primero al JSON nativo.
 
 El selector de idioma está en la cabecera, con banderas en SVG inline y `aria-current`. Es
 HTML puro: funciona sin JavaScript.
