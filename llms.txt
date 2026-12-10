@@ -35,7 +35,7 @@ seven-day guarantee.
 
 ## Free instruments
 
-Twelve free browser tools, no account and no paywall: https://globalcorpcompany.com/tools.html
+Thirteen free browser tools, no account and no paywall: https://globalcorpcompany.com/tools.html
 
 Open source, for AI agents: [vidscan](https://github.com/Cha0smagick/ai-agent-eyes-watch-video-and-extract-info) — a Python CLI and an MCP server that gives an agent eyes on video (objects, motion, tracks, on-screen text, scene cuts) on the local machine. MIT for the code; the detector weights are downloaded at runtime under their own licence. Built and published by Globalcorp Company.
 

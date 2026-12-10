@@ -59,7 +59,13 @@
     "Repository": "Repositorio",
     "Gives an AI agent eyes on video without spending a token: objects, motion, tracks, on-screen text and scene cuts, computed on your machine. A Python CLI and an MCP server, installed from source. MIT for the code; the detector weights download at runtime under their own licence. Built and published by Globalcorp Company.": "Le da ojos a un agente de IA sobre vídeo sin gastar un token: objetos, movimiento, tracks, texto en pantalla y cortes de escena, calculado en tu máquina. Un CLI de Python y un servidor MCP; se instala desde el código fuente. MIT para el código; los pesos del detector se descargan en tiempo de ejecución bajo su propia licencia. Construido y publicado por Globalcorp Company.",
     "Open source, for agents:": "Código abierto, para agentes:",
-    "gives an AI agent eyes on video, locally and free.": "le da ojos a un agente de IA sobre vídeo, en local y gratis."
+    "gives an AI agent eyes on video, locally and free.": "le da ojos a un agente de IA sobre vídeo, en local y gratis.",
+    "Thirteen": "Trece",
+    "Thirteen instruments. No account, no trial, no card.": "Trece instrumentos. Sin cuenta, sin prueba, sin tarjeta.",
+    "Thirteen free instruments: statistics, mathematics, chess, poker, sports analytics and an RPG wiki. No account, no trial, no card.": "Trece instrumentos gratuitos: estadística, matemáticas, ajedrez, póker, analítica deportiva y una wiki de rol. Sin cuenta, sin prueba, sin tarjeta.",
+    "Thirteen free instruments. No account, no trial, no card.": "Trece instrumentos gratuitos. Sin cuenta, sin prueba, sin tarjeta.",
+    "Reinos de Arkania III — La wiki": "Reinos de Arkania III — La wiki",
+    "A complete Spanish wiki for the 1996 RPG: walkthrough, acts, characters, bestiary, the city of Riva, dungeons, maps, mods and the rescued Spanish release.": "Una wiki completa en español del RPG de 1996: guía, actos, personajes, bestiario, la ciudad de Riva, mazmorras, mapas, mods y el lanzamiento español rescatado."
   },
   "pt": {
     "Privacy · Rev. 2026-12": "Privacidade · Rev. 2026-12",
@@ -121,6 +127,12 @@
     "Repository": "Repositório",
     "Gives an AI agent eyes on video without spending a token: objects, motion, tracks, on-screen text and scene cuts, computed on your machine. A Python CLI and an MCP server, installed from source. MIT for the code; the detector weights download at runtime under their own licence. Built and published by Globalcorp Company.": "Dá olhos a um agente de IA sobre vídeo sem gastar um token: objetos, movimento, tracks, texto na tela e cortes de cena, calculado na sua máquina. Um CLI em Python e um servidor MCP; instala-se a partir do código-fonte. MIT para o código; os pesos do detector são baixados em tempo de execução sob a própria licença. Construído e publicado pela Globalcorp Company.",
     "Open source, for agents:": "Código aberto, para agentes:",
-    "gives an AI agent eyes on video, locally and free.": "dá olhos a um agente de IA sobre vídeo, local e grátis."
+    "gives an AI agent eyes on video, locally and free.": "dá olhos a um agente de IA sobre vídeo, local e grátis.",
+    "Thirteen": "Treze",
+    "Thirteen instruments. No account, no trial, no card.": "Treze instrumentos. Sem conta, sem teste, sem cartão.",
+    "Thirteen free instruments: statistics, mathematics, chess, poker, sports analytics and an RPG wiki. No account, no trial, no card.": "Treze instrumentos gratuitos: estatística, matemática, xadrez, pôquer, análise esportiva e uma wiki de RPG. Sem conta, sem teste, sem cartão.",
+    "Thirteen free instruments. No account, no trial, no card.": "Treze instrumentos gratuitos. Sem conta, sem teste, sem cartão.",
+    "Reinos de Arkania III — La wiki": "Reinos de Arkania III — A wiki",
+    "A complete Spanish wiki for the 1996 RPG: walkthrough, acts, characters, bestiary, the city of Riva, dungeons, maps, mods and the rescued Spanish release.": "Uma wiki completa em espanhol do RPG de 1996: guia, atos, personagens, bestiário, a cidade de Riva, masmorras, mapas, mods e o lançamento espanhol resgatado."
   }
 }

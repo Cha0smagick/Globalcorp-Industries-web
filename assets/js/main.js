@@ -10,7 +10,7 @@
      The markup keeps its last good value as a static fallback for no-JS. */
   var CATALOG = {
     instruments: 2,
-    freeTools: 12,
+    freeTools: 13,
     bundle: 59,
     books: [
       { id: "poker52", price: 24.99 },
@@ -21,11 +21,11 @@
     ]
   };
 
-  var WORDS = "zero one two three four five six seven eight nine ten eleven twelve".split(" ");
+  var WORDS = "zero one two three four five six seven eight nine ten eleven twelve thirteen".split(" ");
   var NUMBERS = {
     en: WORDS,
-    es: "cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce".split(" "),
-    pt: "zero um dois três quatro cinco seis sete oito nove dez onze doze".split(" ")
+    es: "cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece".split(" "),
+    pt: "zero um dois três quatro cinco seis sete oito nove dez onze doze treze".split(" ")
   };
   var LANG = (document.documentElement.lang || "en").slice(0, 2);
   var word = function (n) { return (NUMBERS[LANG] || NUMBERS.en)[n] || String(n); };

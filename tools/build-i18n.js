@@ -73,7 +73,7 @@ const OVERRIDES = {
     "Globalcorp Company — data instruments with provenance": "Globalcorp Company — instrumentos de datos con procedencia",
     "Data instruments — football & sabermetrics APIs": "Instrumentos de datos — APIs de fútbol y sabermetría",
     "Books by Alejandro Quintero Ruiz": "Libros de Alejandro Quintero Ruiz",
-    "Free instruments — twelve tools, no sign-up": "Instrumentos gratis — doce herramientas, sin registro",
+    "Free instruments — thirteen tools, no sign-up": "Instrumentos gratis — trece herramientas, sin registro",
     "Contact — Globalcorp Company": "Contacto — Globalcorp Company",
     "Written by Alejandro Quintero Ruiz. Each one replaces an opinion with a procedure you can run again tomorrow.": "Escritos por Alejandro Quintero Ruiz. Cada uno sustituye una opinión por un procedimiento que puedes repetir mañana.",
     "Do not take our word for it. Take the record's.": "No nos creas a nosotros. Créale al registro.",
@@ -123,7 +123,7 @@ const OVERRIDES = {
     "Globalcorp Company — data instruments with provenance": "Globalcorp Company — instrumentos de dados com procedência",
     "Data instruments — football & sabermetrics APIs": "Instrumentos de dados — APIs de futebol e sabermetria",
     "Books by Alejandro Quintero Ruiz": "Livros de Alejandro Quintero Ruiz",
-    "Free instruments — twelve tools, no sign-up": "Instrumentos grátis — doze ferramentas, sem cadastro",
+    "Free instruments — thirteen tools, no sign-up": "Instrumentos grátis — treze ferramentas, sem cadastro",
     "Contact — Globalcorp Company": "Contato — Globalcorp Company",
     "Written by Alejandro Quintero Ruiz. Each one replaces an opinion with a procedure you can run again tomorrow.": "Escritos por Alejandro Quintero Ruiz. Cada um substitui uma opinião por um procedimento que você pode repetir amanhã.",
     "Do not take our word for it. Take the record's.": "Não acredite na nossa palavra. Acredite no registro.",
@@ -281,7 +281,7 @@ const TITLES = {
     "index.html": "Globalcorp Company — data instruments with provenance",
     "productos.html": "Data instruments — football &amp; sabermetrics APIs",
     "books.html": "Books by Alejandro Quintero Ruiz",
-    "tools.html": "Free instruments — twelve tools, no sign-up",
+    "tools.html": "Free instruments — thirteen tools, no sign-up",
     "contacto.html": "Contact — Globalcorp Company",
     "privacy.html": "Privacy — Globalcorp Company"
   },
@@ -289,7 +289,7 @@ const TITLES = {
     "index.html": "Globalcorp Company — instrumentos de datos con procedencia",
     "productos.html": "Instrumentos de datos — APIs de fútbol y sabermetría",
     "books.html": "Libros de Alejandro Quintero Ruiz",
-    "tools.html": "Instrumentos gratis — doce herramientas, sin registro",
+    "tools.html": "Instrumentos gratis — trece herramientas, sin registro",
     "contacto.html": "Contacto — Globalcorp Company",
     "privacy.html": "Privacidad — Globalcorp Company"
   },
@@ -297,7 +297,7 @@ const TITLES = {
     "index.html": "Globalcorp Company — instrumentos de dados com procedência",
     "productos.html": "Instrumentos de dados — APIs de futebol e sabermetria",
     "books.html": "Livros de Alejandro Quintero Ruiz",
-    "tools.html": "Instrumentos grátis — doze ferramentas, sem cadastro",
+    "tools.html": "Instrumentos grátis — treze ferramentas, sem cadastro",
     "contacto.html": "Contato — Globalcorp Company",
     "privacy.html": "Privacidade — Globalcorp Company"
   }
