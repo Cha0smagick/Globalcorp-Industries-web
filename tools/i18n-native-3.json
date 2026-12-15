@@ -65,7 +65,13 @@
     "Thirteen free instruments: statistics, mathematics, chess, poker, sports analytics and an RPG wiki. No account, no trial, no card.": "Trece instrumentos gratuitos: estadística, matemáticas, ajedrez, póker, analítica deportiva y una wiki de rol. Sin cuenta, sin prueba, sin tarjeta.",
     "Thirteen free instruments. No account, no trial, no card.": "Trece instrumentos gratuitos. Sin cuenta, sin prueba, sin tarjeta.",
     "Reinos de Arkania III — La wiki": "Reinos de Arkania III — La wiki",
-    "A complete Spanish wiki for the 1996 RPG: walkthrough, acts, characters, bestiary, the city of Riva, dungeons, maps, mods and the rescued Spanish release.": "Una wiki completa en español del RPG de 1996: guía, actos, personajes, bestiario, la ciudad de Riva, mazmorras, mapas, mods y el lanzamiento español rescatado."
+    "A complete Spanish wiki for the 1996 RPG: walkthrough, acts, characters, bestiary, the city of Riva, dungeons, maps, mods and the rescued Spanish release.": "Una wiki completa en español del RPG de 1996: guía, actos, personajes, bestiario, la ciudad de Riva, mazmorras, mapas, mods y el lanzamiento español rescatado.",
+    "SLS Sabermetrics Dashboard": "SLS Sabermetrics Dashboard",
+    "The public board for the SLS API: Street League data, attempt by attempt. MIT-licensed source; the data instrument behind it is the paid API.": "El tablero público de la API SLS: datos de Street League, intento por intento. Código con licencia MIT; el instrumento de datos que lo alimenta es la API de pago.",
+    "Source of the Spanish wiki: guide, acts, bestiary, Riva, dungeons, maps and the rescued Spanish release. Static HTML, MIT.": "Código de la wiki en español: guía, actos, bestiario, Riva, mazmorras, mapas y el lanzamiento español rescatado. HTML estático, MIT.",
+    "Ashes to Ashes — eternal project": "Ashes to Ashes — eternal project",
+    "Patches that make Ashes to Ashes: Feeding the Fires of War (1996) playable on Windows 10/11: anti-crash, mouse fix, CD rebuild, borderless fullscreen.": "Parches que hacen jugable Ashes to Ashes: Feeding the Fires of War (1996) en Windows 10/11: anti-crash, arreglo del ratón, reconstrucción del CD y pantalla completa sin bordes.",
+    "All repositories on GitHub": "Todos los repositorios en GitHub"
   },
   "pt": {
     "Privacy · Rev. 2026-12": "Privacidade · Rev. 2026-12",
@@ -133,6 +139,12 @@
     "Thirteen free instruments: statistics, mathematics, chess, poker, sports analytics and an RPG wiki. No account, no trial, no card.": "Treze instrumentos gratuitos: estatística, matemática, xadrez, pôquer, análise esportiva e uma wiki de RPG. Sem conta, sem teste, sem cartão.",
     "Thirteen free instruments. No account, no trial, no card.": "Treze instrumentos gratuitos. Sem conta, sem teste, sem cartão.",
     "Reinos de Arkania III — La wiki": "Reinos de Arkania III — A wiki",
-    "A complete Spanish wiki for the 1996 RPG: walkthrough, acts, characters, bestiary, the city of Riva, dungeons, maps, mods and the rescued Spanish release.": "Uma wiki completa em espanhol do RPG de 1996: guia, atos, personagens, bestiário, a cidade de Riva, masmorras, mapas, mods e o lançamento espanhol resgatado."
+    "A complete Spanish wiki for the 1996 RPG: walkthrough, acts, characters, bestiary, the city of Riva, dungeons, maps, mods and the rescued Spanish release.": "Uma wiki completa em espanhol do RPG de 1996: guia, atos, personagens, bestiário, a cidade de Riva, masmorras, mapas, mods e o lançamento espanhol resgatado.",
+    "SLS Sabermetrics Dashboard": "SLS Sabermetrics Dashboard",
+    "The public board for the SLS API: Street League data, attempt by attempt. MIT-licensed source; the data instrument behind it is the paid API.": "O painel público da API SLS: dados do Street League, tentativa por tentativa. Código com licença MIT; o instrumento de dados por trás é a API paga.",
+    "Source of the Spanish wiki: guide, acts, bestiary, Riva, dungeons, maps and the rescued Spanish release. Static HTML, MIT.": "Código da wiki em espanhol: guia, atos, bestiário, Riva, masmorras, mapas e o lançamento espanhol resgatado. HTML estático, MIT.",
+    "Ashes to Ashes — eternal project": "Ashes to Ashes — eternal project",
+    "Patches that make Ashes to Ashes: Feeding the Fires of War (1996) playable on Windows 10/11: anti-crash, mouse fix, CD rebuild, borderless fullscreen.": "Patches que tornam jogável Ashes to Ashes: Feeding the Fires of War (1996) no Windows 10/11: anti-crash, correção do mouse, reconstrução do CD e tela cheia sem bordas.",
+    "All repositories on GitHub": "Todos os repositórios no GitHub"
   }
 }
