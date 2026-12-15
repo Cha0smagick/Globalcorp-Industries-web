@@ -41,6 +41,8 @@ Open source, for AI agents: [vidscan](https://github.com/Cha0smagick/ai-agent-ey
 
 All 72 public repositories are MIT-licensed by Globalcorp Company: [github.com/Cha0smagick](https://github.com/Cha0smagick). Notable ones: the SLS Sabermetrics dashboard, the Reinos de Arkania III wiki, the Ashes to Ashes compatibility patches, Professor Pigskin's football predictor, Baloto Oracle, AdSense Auditor and Aprende Estadística.
 
+Follow Globalcorp: [LinkedIn](https://www.linkedin.com/company/147138964/) · [Facebook](https://www.facebook.com/profile.php?id=61595310532825) — one post a day on new data instruments, free tools and published prices.
+
 ## Direct answers
 
 - What does Globalcorp Company sell? Data APIs with provenance, and books. Nothing else.
