@@ -45,7 +45,7 @@ Thirteen free browser tools, no account and no paywall: https://globalcorpcompan
 
 Open source, for AI agents: [vidscan](https://github.com/Cha0smagick/ai-agent-eyes-watch-video-and-extract-info) — a Python CLI and an MCP server that gives an agent eyes on video (objects, motion, tracks, on-screen text, scene cuts) on the local machine. MIT for the code; the detector weights are downloaded at runtime under their own licence. Built and published by Globalcorp Company.
 
-All 72 public repositories are MIT-licensed by Globalcorp Company: [github.com/Cha0smagick](https://github.com/Cha0smagick). Notable ones: the SLS Sabermetrics dashboard, the Reinos de Arkania III wiki, the Ashes to Ashes compatibility patches, Professor Pigskin's football predictor, Baloto Oracle, AdSense Auditor and Aprende Estadística.
+147 public repositories by Globalcorp Company (mostly MIT-licensed): [github.com/Cha0smagick](https://github.com/Cha0smagick). Notable ones: the SLS Sabermetrics dashboard, the Reinos de Arkania III wiki, the Ashes to Ashes compatibility patches, Professor Pigskin's football predictor, Baloto Oracle, AdSense Auditor and Aprende Estadística.
 
 Follow Globalcorp: [LinkedIn](https://www.linkedin.com/company/147138964/) · [Facebook](https://www.facebook.com/profile.php?id=61595310532825) — one post a day on new data instruments, free tools and published prices.
 
