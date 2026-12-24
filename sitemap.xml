@@ -180,4 +180,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://globalcorpcompany.com/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalcorpcompany.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globalcorpcompany.com/es/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalcorpcompany.com/services.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://globalcorpcompany.com/es/servicios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://globalcorpcompany.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://globalcorpcompany.com/es/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://globalcorpcompany.com/services.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

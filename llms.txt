@@ -2,10 +2,16 @@
 
 > Private software company in Bogotá, Colombia. It builds data instruments (REST APIs) that
 > ship provenance with every record, and publishes books on statistics, decision-making and
-> applied anthropology. No consulting, no custom work, no agency services.
+> applied anthropology. It also offers applied statistics services: statistical review for theses
+> and articles, data analysis and reports, and custom data instruments.
 
 Canonical site: https://globalcorpcompany.com/
 Indexed pages: https://globalcorpcompany.com/sitemap.xml
+
+## Services
+
+- [Services](https://globalcorpcompany.com/services.html) (EN) — statistical review of theses and articles, data analysis and reports, custom instruments. Answered by Alejandro Quintero Ruiz, lecturer in Statistics (ORCID 0009-0006-4211-4104).
+- [Servicios](https://globalcorpcompany.com/es/servicios.html) (ES) — mismo alcance en español.
 
 ## Paid data instruments
 
